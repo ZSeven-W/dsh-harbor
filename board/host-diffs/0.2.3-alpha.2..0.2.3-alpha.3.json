@@ -1,0 +1,133 @@
+{
+  "from": {
+    "version": "0.2.3-alpha.2",
+    "packages": 349,
+    "clientModules": 94
+  },
+  "to": {
+    "version": "0.2.3-alpha.3",
+    "packages": 367,
+    "clientModules": 105
+  },
+  "packages": {
+    "added": [
+      "@deepseek-ai/dsh-client-script-realm",
+      "@deepseek-ai/dsh-client-script-realm-iframe",
+      "@deepseek-ai/dsh-client-ui-connectors",
+      "@deepseek-ai/dsh-client-ui-dockkit",
+      "@deepseek-ai/dsh-client-ui-office-frame-forwarding",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-read-aloud",
+      "@deepseek-ai/dsh-client-ui-responsive",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-frame-forwarding",
+      "@deepseek-ai/dsh-office-frame-forwarding-bundle",
+      "@deepseek-ai/dsh-read-aloud",
+      "@deepseek-ai/dsh-read-aloud-bundle",
+      "@deepseek-ai/dsh-sandbox-policy-git",
+      "@deepseek-ai/dsh-shared-texture",
+      "@deepseek-ai/dsh-speech-to-text-deepseek",
+      "@deepseek-ai/dsh-text-to-speech",
+      "@deepseek-ai/dsh-text-to-speech-deepseek",
+      "@deepseek-ai/dsh-tool-document",
+      "@deepseek-ai/dsh-tool-registry-native",
+      "@deepseek-ai/dsh-tool-registry-ptc",
+      "@deepseek-ai/libreoffice-kit-linux-x64-glibc"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-tool-executor-native",
+      "@deepseek-ai/dsh-tool-executor-ptc",
+      "@deepseek-ai/dsh-tool-office",
+      "@deepseek-ai/libreoffice-kit-wasm"
+    ]
+  },
+  "clientModules": {
+    "added": [
+      "@deepseek-ai/dsh-client-script-realm",
+      "@deepseek-ai/dsh-client-script-realm-iframe",
+      "@deepseek-ai/dsh-client-ui-connectors",
+      "@deepseek-ai/dsh-client-ui-dockkit",
+      "@deepseek-ai/dsh-client-ui-office-frame-forwarding",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-read-aloud",
+      "@deepseek-ai/dsh-client-ui-responsive",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-frame-forwarding",
+      "@deepseek-ai/dsh-shared-texture"
+    ],
+    "removed": []
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [
+    {
+      "name": "@deepseek-ai/dsh-agent",
+      "added": [
+        "foldConsumedWorkForEvent"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-app-boot",
+      "added": [
+        "reportBundlePluginWarnings"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-speech-to-text",
+      "added": [
+        "SpeechTranscriptionError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-official-bundles",
+      "added": [
+        "CONNECTOR_BUNDLES",
+        "DESKTOP_ONLY_BUNDLES",
+        "OFFICIAL_CONNECTOR_CATALOG"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-schedule",
+      "added": [
+        "SourceError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-tools",
+      "added": [
+        "ToolCompositionError",
+        "ToolRegistryUnavailableError"
+      ],
+      "removed": [
+        "ToolActivationError",
+        "ToolExecutorUnavailableError"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-values",
+      "added": [
+        "hasPlainPrototype"
+      ],
+      "removed": []
+    }
+  ],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 4,
+    "packagesAdded": 22,
+    "clientModulesRemoved": 0,
+    "exportsRemovedIn": 1,
+    "versionBumps": 343,
+    "breaking": true
+  }
+}
