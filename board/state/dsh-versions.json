@@ -2,9 +2,10 @@
   "tags": {
     "next": "0.2.2-rc.5",
     "latest": "0.2.2-rc.5",
-    "alpha": "0.2.3-alpha.3"
+    "alpha": "0.2.3-alpha.4"
   },
   "versions": [
+    "0.2.3-alpha.4",
     "0.2.3-alpha.3",
     "0.2.3-alpha.2",
     "0.2.3-alpha.1",
@@ -43,8 +44,7 @@
     "0.1.2-alpha.5",
     "0.1.2-alpha.4",
     "0.1.2-alpha.3",
-    "0.1.2-alpha.2",
-    "0.1.1-rc.2"
+    "0.1.2-alpha.2"
   ],
-  "checkedAt": "2026-11-28T18:51:53.174Z"
+  "checkedAt": "2026-12-05T17:05:36.402Z"
 }
