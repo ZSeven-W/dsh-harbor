@@ -1,0 +1,159 @@
+{
+  "from": {
+    "version": "0.2.3-alpha.3",
+    "packages": 367,
+    "clientModules": 105
+  },
+  "to": {
+    "version": "0.2.3-alpha.4",
+    "packages": 380,
+    "clientModules": 109
+  },
+  "packages": {
+    "added": [
+      "@deepseek-ai/dsh-client-ui-environment",
+      "@deepseek-ai/dsh-client-ui-react",
+      "@deepseek-ai/dsh-environment",
+      "@deepseek-ai/dsh-environment-ssh",
+      "@deepseek-ai/dsh-environment-ssh-config",
+      "@deepseek-ai/dsh-fs-env",
+      "@deepseek-ai/dsh-session-auto-resume",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-data-persisted",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-tool-environment",
+      "@deepseek-ai/dsh-util-bwrap",
+      "@deepseek-ai/dsh-util-file-operations"
+    ],
+    "removed": []
+  },
+  "clientModules": {
+    "added": [
+      "@deepseek-ai/dsh-client-ui-environment",
+      "@deepseek-ai/dsh-client-ui-react",
+      "@deepseek-ai/dsh-host-directory-picker-auto",
+      "@deepseek-ai/dsh-session-auto-resume"
+    ],
+    "removed": []
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [
+    {
+      "name": "@deepseek-ai/dsh-api-session-controller",
+      "added": [],
+      "removed": [
+        "SessionFileReferences"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-api-settings-controller",
+      "added": [
+        "ModelController"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-api-workspace-files",
+      "added": [
+        "DesktopFiles"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-cua",
+      "added": [
+        "Config"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-error",
+      "added": [
+        "errorMessage"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-host-directory-picker-auto",
+      "added": [],
+      "removed": [
+        "SURFACE_PACKAGES"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-sandbox",
+      "added": [
+        "remoteSandboxPolicy"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session",
+      "added": [
+        "MESSAGE_PROJECTION_EVENT_TYPES",
+        "assertSourceEventReferences",
+        "checkSessionLog",
+        "validateSessionEventData",
+        "validateSurfaceMetadata"
+      ],
+      "removed": [
+        "Session",
+        "SessionPreparation",
+        "SessionStore",
+        "appendPluginRecord",
+        "canonicalHeader",
+        "default",
+        "foldRequestHeader",
+        "foldSurface",
+        "headerEquals",
+        "pluginRecordOf",
+        "validateSessionLog"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-tools",
+      "added": [
+        "EnvironmentUnavailableError",
+        "EnvironmentUnsupportedError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-crypto",
+      "added": [
+        "base64ToBytes"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-workspace-path",
+      "added": [
+        "relativeDirectoryUnder",
+        "relativePathUnder"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-workspace",
+      "added": [
+        "WorkspaceActiveSessionsError"
+      ],
+      "removed": []
+    }
+  ],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 0,
+    "packagesAdded": 13,
+    "clientModulesRemoved": 0,
+    "exportsRemovedIn": 3,
+    "versionBumps": 363,
+    "breaking": true
+  }
+}
