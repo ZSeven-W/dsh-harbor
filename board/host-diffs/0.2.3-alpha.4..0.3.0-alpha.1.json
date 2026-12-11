@@ -1,0 +1,119 @@
+{
+  "from": {
+    "version": "0.2.3-alpha.4",
+    "packages": 380,
+    "clientModules": 109
+  },
+  "to": {
+    "version": "0.3.0-alpha.1",
+    "packages": 389,
+    "clientModules": 113
+  },
+  "packages": {
+    "added": [
+      "@deepseek-ai/dsh-app-cast",
+      "@deepseek-ai/dsh-client-ui-device-info",
+      "@deepseek-ai/dsh-client-ui-exec-host",
+      "@deepseek-ai/dsh-client-ui-slot-inspector",
+      "@deepseek-ai/dsh-cua-animations",
+      "@deepseek-ai/dsh-device-hub",
+      "@deepseek-ai/dsh-exec-host",
+      "@deepseek-ai/dsh-exec-host-ssh",
+      "@deepseek-ai/dsh-exec-host-ssh-config",
+      "@deepseek-ai/dsh-fs-exec-host",
+      "@deepseek-ai/dsh-host-environment",
+      "@deepseek-ai/dsh-latest-reminder",
+      "@deepseek-ai/dsh-sdk-preset",
+      "@deepseek-ai/dsh-tool-exec-host",
+      "@deepseek-ai/dsh-working-directory-context"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-client-ui-environment",
+      "@deepseek-ai/dsh-environment",
+      "@deepseek-ai/dsh-environment-ssh",
+      "@deepseek-ai/dsh-environment-ssh-config",
+      "@deepseek-ai/dsh-fs-env",
+      "@deepseek-ai/dsh-tool-environment"
+    ]
+  },
+  "clientModules": {
+    "added": [
+      "@deepseek-ai/dsh-app-cast",
+      "@deepseek-ai/dsh-client-ui-device-info",
+      "@deepseek-ai/dsh-client-ui-exec-host",
+      "@deepseek-ai/dsh-client-ui-slot-inspector",
+      "@deepseek-ai/dsh-device-hub"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-client-ui-environment"
+    ]
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [
+    {
+      "name": "@deepseek-ai/dsh-agent-loop",
+      "added": [],
+      "removed": [
+        "CONFIGURED_AGENT_IDENTITIES_KEY"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-sandbox",
+      "added": [
+        "SANDBOX_RUNNERS"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-data",
+      "added": [
+        "SESSION_STATE_INVALID_PERSISTED_FORM",
+        "SESSION_STATE_LOG_GAP",
+        "SESSION_STATE_UNREGISTERED",
+        "SESSION_STATE_VERSION_CONFLICT"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-projection-cache",
+      "added": [],
+      "removed": [
+        "checkpointRow"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-tools",
+      "added": [
+        "HostUnavailableError",
+        "HostUnsupportedError"
+      ],
+      "removed": [
+        "EnvironmentUnavailableError",
+        "EnvironmentUnsupportedError"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-values",
+      "added": [
+        "readBrowserModel",
+        "readBrowserUserAgent"
+      ],
+      "removed": []
+    }
+  ],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 6,
+    "packagesAdded": 15,
+    "clientModulesRemoved": 1,
+    "exportsRemovedIn": 3,
+    "versionBumps": 371,
+    "breaking": true
+  }
+}
