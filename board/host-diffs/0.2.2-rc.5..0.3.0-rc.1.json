@@ -1,0 +1,548 @@
+{
+  "from": {
+    "version": "0.2.2-rc.5",
+    "packages": 337,
+    "clientModules": 91
+  },
+  "to": {
+    "version": "0.3.0-rc.1",
+    "packages": 389,
+    "clientModules": 113
+  },
+  "packages": {
+    "added": [
+      "@deepseek-ai/dsh-app-cast",
+      "@deepseek-ai/dsh-cli-account",
+      "@deepseek-ai/dsh-client-remote-connection",
+      "@deepseek-ai/dsh-client-script-realm",
+      "@deepseek-ai/dsh-client-script-realm-iframe",
+      "@deepseek-ai/dsh-client-ui-connector-account",
+      "@deepseek-ai/dsh-client-ui-connectors",
+      "@deepseek-ai/dsh-client-ui-device-info",
+      "@deepseek-ai/dsh-client-ui-dockkit",
+      "@deepseek-ai/dsh-client-ui-exec-host",
+      "@deepseek-ai/dsh-client-ui-office-frame-forwarding",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-react",
+      "@deepseek-ai/dsh-client-ui-read-aloud",
+      "@deepseek-ai/dsh-client-ui-responsive",
+      "@deepseek-ai/dsh-client-ui-session-panel",
+      "@deepseek-ai/dsh-client-ui-session-status",
+      "@deepseek-ai/dsh-client-ui-slot-inspector",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-cua-animations",
+      "@deepseek-ai/dsh-cua-mcp",
+      "@deepseek-ai/dsh-cua-windows",
+      "@deepseek-ai/dsh-deepseek-auth",
+      "@deepseek-ai/dsh-device-hub",
+      "@deepseek-ai/dsh-exec-host",
+      "@deepseek-ai/dsh-exec-host-ssh",
+      "@deepseek-ai/dsh-exec-host-ssh-config",
+      "@deepseek-ai/dsh-forge-gitlab",
+      "@deepseek-ai/dsh-frame-forwarding",
+      "@deepseek-ai/dsh-fs-exec-host",
+      "@deepseek-ai/dsh-host-authentication-token",
+      "@deepseek-ai/dsh-host-environment",
+      "@deepseek-ai/dsh-latest-reminder",
+      "@deepseek-ai/dsh-mcp-account",
+      "@deepseek-ai/dsh-office-frame-forwarding-bundle",
+      "@deepseek-ai/dsh-read-aloud",
+      "@deepseek-ai/dsh-read-aloud-bundle",
+      "@deepseek-ai/dsh-sandbox-policy-git",
+      "@deepseek-ai/dsh-sdk-preset",
+      "@deepseek-ai/dsh-session-auto-resume",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-data-persisted",
+      "@deepseek-ai/dsh-session-persistence-sqlite",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-shared-texture",
+      "@deepseek-ai/dsh-speech-to-text-deepseek",
+      "@deepseek-ai/dsh-text-to-speech",
+      "@deepseek-ai/dsh-text-to-speech-deepseek",
+      "@deepseek-ai/dsh-timeline",
+      "@deepseek-ai/dsh-tool-document",
+      "@deepseek-ai/dsh-tool-exec-host",
+      "@deepseek-ai/dsh-tool-registry-native",
+      "@deepseek-ai/dsh-tool-registry-ptc",
+      "@deepseek-ai/dsh-tool-session-control",
+      "@deepseek-ai/dsh-upstream-skills",
+      "@deepseek-ai/dsh-util-bwrap",
+      "@deepseek-ai/dsh-util-file-operations",
+      "@deepseek-ai/dsh-util-text-search",
+      "@deepseek-ai/dsh-working-directory-context",
+      "@deepseek-ai/libreoffice-kit-linux-x64-glibc"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-client-ui-settings-plugin-inventory",
+      "@deepseek-ai/dsh-client-ui-settings-plugins",
+      "@deepseek-ai/dsh-personalized-recommendations",
+      "@deepseek-ai/dsh-tool-executor-native",
+      "@deepseek-ai/dsh-tool-executor-ptc",
+      "@deepseek-ai/dsh-tool-office",
+      "@deepseek-ai/dsh-tool-working-directory",
+      "@deepseek-ai/libreoffice-kit-wasm"
+    ]
+  },
+  "clientModules": {
+    "added": [
+      "@deepseek-ai/dsh-app-cast",
+      "@deepseek-ai/dsh-client-remote-connection",
+      "@deepseek-ai/dsh-client-script-realm",
+      "@deepseek-ai/dsh-client-script-realm-iframe",
+      "@deepseek-ai/dsh-client-ui-connector-account",
+      "@deepseek-ai/dsh-client-ui-connectors",
+      "@deepseek-ai/dsh-client-ui-device-info",
+      "@deepseek-ai/dsh-client-ui-dockkit",
+      "@deepseek-ai/dsh-client-ui-exec-host",
+      "@deepseek-ai/dsh-client-ui-office-frame-forwarding",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-react",
+      "@deepseek-ai/dsh-client-ui-read-aloud",
+      "@deepseek-ai/dsh-client-ui-responsive",
+      "@deepseek-ai/dsh-client-ui-session-panel",
+      "@deepseek-ai/dsh-client-ui-session-status",
+      "@deepseek-ai/dsh-client-ui-slot-inspector",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-device-hub",
+      "@deepseek-ai/dsh-frame-forwarding",
+      "@deepseek-ai/dsh-host-directory-picker-auto",
+      "@deepseek-ai/dsh-session-auto-resume",
+      "@deepseek-ai/dsh-shared-texture",
+      "@deepseek-ai/dsh-timeline"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-client-ui-settings-plugin-inventory",
+      "@deepseek-ai/dsh-client-ui-settings-plugins"
+    ]
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [
+    {
+      "name": "@deepseek-ai/cordis-plugin-include",
+      "added": [
+        "entryYamlErrorPosition",
+        "parseEntryYaml",
+        "stringifyEntryYaml"
+      ],
+      "removed": [
+        "entryListSchema"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/cordis-plugin-loader",
+      "added": [
+        "EntryValidationError",
+        "ModuleNotFoundError",
+        "formatIssue",
+        "formatIssues",
+        "formatLocation",
+        "relocate",
+        "validateOptions"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-action-cards",
+      "added": [],
+      "removed": [
+        "ActionCardError",
+        "Config"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-agent",
+      "added": [
+        "foldConsumedWorkForEvent"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-agent-loop",
+      "added": [],
+      "removed": [
+        "CONFIGURED_AGENT_IDENTITIES_KEY"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-api-session-controller",
+      "added": [],
+      "removed": [
+        "SessionFileReferences"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-api-settings-controller",
+      "added": [
+        "ModelController"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-api-workspace-files",
+      "added": [
+        "DesktopFiles"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-app-boot",
+      "added": [
+        "reportBundlePluginWarnings"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-atomic-write",
+      "added": [
+        "FileLockError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-client-connection",
+      "added": [
+        "ConnectionAuthentication"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-client-hmr",
+      "added": [],
+      "removed": [
+        "EVENTS_ENDPOINT"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-client-ui-context-menu",
+      "added": [
+        "Config"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-client-ui-workspace",
+      "added": [
+        "Config"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-cordis-host-runner",
+      "added": [
+        "InspectError",
+        "PluginToolError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-credentials",
+      "added": [
+        "credentialRefConfigured",
+        "normalizeApiKey",
+        "resolveCredentialRef"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-cua",
+      "added": [
+        "Config"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-error",
+      "added": [
+        "errorMessage"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-liveshare-protocol",
+      "added": [
+        "LIVESHARE_OWNER_PLATFORMS"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-speech-to-text",
+      "added": [
+        "SpeechTranscriptionError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-worktree",
+      "added": [
+        "WorktreeError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-file-reference-local",
+      "added": [],
+      "removed": [
+        "DEFAULT_FILE_SEARCH_EXCLUDED_DIRECTORIES",
+        "DEFAULT_FILE_SEARCH_MAX_ENTRIES",
+        "DEFAULT_FILE_SEARCH_MAX_RESULTS",
+        "FILE_REFERENCE_PROMPT",
+        "WorkspaceFileSearch",
+        "activeAtToken",
+        "formatFileMention"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-home-paths",
+      "added": [
+        "dshPath"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-host-directory-picker-auto",
+      "added": [],
+      "removed": [
+        "SURFACE_PACKAGES"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm",
+      "added": [],
+      "removed": [
+        "assertUsableApiKey",
+        "normalizeApiKey"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm-deepseek",
+      "added": [
+        "DEFAULT_REQUEST_IMAGE_TARGET_BYTES",
+        "resolveRequestImageTargetBytes"
+      ],
+      "removed": [
+        "DEFAULT_REQUEST_IMAGE_MAX_BYTES",
+        "deepSeekApiKeyConfigured",
+        "rejectDeepSeekAccountToken",
+        "resolveDeepSeekAccountToken",
+        "resolveDeepSeekApiKey",
+        "resolveRequestImageMaxBytes"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm-deepseek-account",
+      "added": [],
+      "removed": [
+        "plainAccountOptions",
+        "resolveAccountOptions"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm-deepseek-api-key",
+      "added": [],
+      "removed": [
+        "plainOptions",
+        "resolveAdapterOptions"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-llm-pi-ai",
+      "added": [],
+      "removed": [
+        "recordKeyFor"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-mcp-client",
+      "added": [
+        "McpClientHost",
+        "McpLocalError",
+        "McpToolError"
+      ],
+      "removed": [
+        "ReconnectSchema",
+        "SERVER_NAME_PATTERN",
+        "assertTemplateSyntax",
+        "connectionStatusOf",
+        "probeServer",
+        "resolveReconnectPolicy"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-official-bundles",
+      "added": [
+        "CONNECTOR_BUNDLES",
+        "DESKTOP_ONLY_BUNDLES",
+        "OFFICIAL_CONNECTOR_CATALOG"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-plan-mode",
+      "added": [
+        "PlanModeError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-plugin-manager",
+      "added": [
+        "PluginManagerError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-plugin-market",
+      "added": [
+        "PluginMarketError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-ptc-runtime",
+      "added": [
+        "PTC_RUNTIME_ERROR_CODES",
+        "PtcImage",
+        "PtcInspectableValue",
+        "PtcRuntimeError",
+        "RESERVED_BINDING_WORDS"
+      ],
+      "removed": [
+        "DUNDER_MEMBER",
+        "PORTABLE_RESERVED_WORDS"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-sandbox",
+      "added": [
+        "SANDBOX_RUNNERS",
+        "remoteSandboxPolicy"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-schedule",
+      "added": [
+        "SourceError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session",
+      "added": [
+        "MESSAGE_PROJECTION_EVENT_TYPES",
+        "assertSourceEventReferences",
+        "buildSessionHeader",
+        "checkSessionLog",
+        "needsInheritedSeedMarker",
+        "validateSessionEventData",
+        "validateSurfaceMetadata"
+      ],
+      "removed": [
+        "Session",
+        "SessionPreparation",
+        "SessionStore",
+        "appendPluginRecord",
+        "canonicalHeader",
+        "default",
+        "foldRequestHeader",
+        "foldSurface",
+        "headerEquals",
+        "pluginRecordOf"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-persistence-jsonl",
+      "added": [
+        "JsonlSessionPersistence"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-projection-cache",
+      "added": [],
+      "removed": [
+        "checkpointRow"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-skill",
+      "added": [
+        "SkillError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-tool-ralph",
+      "added": [
+        "RalphError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-tool-workspace-dependencies",
+      "added": [
+        "WorkspaceDependencyError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-tools",
+      "added": [
+        "HostUnavailableError",
+        "HostUnsupportedError",
+        "ToolCompositionError",
+        "ToolRegistryUnavailableError"
+      ],
+      "removed": [
+        "ToolActivationError",
+        "ToolExecutorUnavailableError"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-crypto",
+      "added": [
+        "base64ToBytes"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-values",
+      "added": [
+        "hasPlainPrototype",
+        "readBrowserModel",
+        "readBrowserUserAgent"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-workspace-path",
+      "added": [
+        "relativeDirectoryUnder",
+        "relativePathUnder"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-workspace",
+      "added": [
+        "WorkspaceActiveSessionsError"
+      ],
+      "removed": []
+    }
+  ],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 8,
+    "packagesAdded": 60,
+    "clientModulesRemoved": 2,
+    "exportsRemovedIn": 17,
+    "versionBumps": 327,
+    "breaking": true
+  }
+}
