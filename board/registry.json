@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-12T17:18:09.415Z",
-  "listed": 5250,
+  "fetchedAt": "2026-12-13T02:53:02.022Z",
+  "listed": 5249,
   "searchRows": 20250,
-  "total": 20189,
-  "fetchedPackuments": 685,
+  "total": 20208,
+  "fetchedPackuments": 277,
   "plugins": [
     {
       "name": "@12inch-glorysoft/dsh-ad-form",
@@ -1143,8 +1143,8 @@
     },
     {
       "name": "@aiwayds/dsh-feishu",
-      "version": "0.23.1",
-      "modified": "2026-12-11T15:22:04.979Z",
+      "version": "0.24.0",
+      "modified": "2026-12-13T02:33:50.087Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -1427,6 +1427,20 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/walke2019/dsh-capability-team.git"
+    },
+    {
+      "name": "@akira-yylm/session-calendar",
+      "version": "2.0.2",
+      "modified": "2026-12-05T18:10:47.022Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/Akira-yylm/dsh-session-calendar.git"
     },
     {
       "name": "@akslcw/dsh-negative-ledger",
@@ -1796,8 +1810,8 @@
     },
     {
       "name": "@ash-qw/dsh-theme-prts",
-      "version": "4.4.0",
-      "modified": "2026-11-25T14:40:03.431Z",
+      "version": "4.5.0",
+      "modified": "2026-12-12T18:19:54.144Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -1988,6 +2002,19 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/HanaAyane/dsh-reasoning-effort.git"
+    },
+    {
+      "name": "@ayaojies/dsh-mobile-android-test",
+      "version": "1.9.0",
+      "modified": "2026-11-23T02:48:24.472Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/AyaoJies/dsh-mobile-android-test.git"
     },
     {
       "name": "@ban-sky/dsh-github",
@@ -2727,16 +2754,6 @@
       "repository": null
     },
     {
-      "name": "@chenwei116057/dsh-harness-kit",
-      "version": "0.6.0",
-      "modified": "2026-12-10T05:06:53.748Z",
-      "bundle": true,
-      "client": false,
-      "clientInject": [],
-      "hostDeps": [],
-      "repository": "git+https://github.com/site-chenwei/dsh-harness-kit.git"
-    },
-    {
       "name": "@chenwei116057/dsh-win-bash",
       "version": "0.2.9",
       "modified": "2026-12-01T10:16:36.999Z",
@@ -2808,8 +2825,8 @@
     },
     {
       "name": "@chsw/dsh-lazy-tools",
-      "version": "1.4.0",
-      "modified": "2026-12-12T13:14:27.410Z",
+      "version": "1.5.0",
+      "modified": "2026-12-12T23:07:19.923Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -3514,26 +3531,6 @@
       "repository": "git+https://github.com/cyrus-xc/better-ego-browser.git"
     },
     {
-      "name": "@czy1326/dsh-restart-button",
-      "version": "1.0.5",
-      "modified": "2026-10-24T15:53:15.351Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-primitives"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-primitives",
-        "@deepseek-ai/dsh-host-webserver"
-      ],
-      "repository": "git+https://github.com/CZY1326/dsh-restart-button.git"
-    },
-    {
       "name": "@d0nj/dsh-codemode",
       "version": "0.5.0",
       "modified": "2026-12-03T08:12:40.031Z",
@@ -3566,8 +3563,8 @@
     },
     {
       "name": "@dan-ai-studio/dshopencodego",
-      "version": "0.4.0",
-      "modified": "2026-12-11T23:41:38.202Z",
+      "version": "0.4.1",
+      "modified": "2026-12-12T23:16:45.471Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -5734,8 +5731,8 @@
     },
     {
       "name": "@dsh-teamwork/dsh-teamwork",
-      "version": "0.31.4",
-      "modified": "2026-12-12T03:10:19.839Z",
+      "version": "0.31.5",
+      "modified": "2026-12-13T01:30:18.960Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -5914,8 +5911,8 @@
     },
     {
       "name": "@ebony-vinyl/dsh-our-free-model",
-      "version": "3.0.1",
-      "modified": "2026-12-05T23:47:57.816Z",
+      "version": "3.1.0",
+      "modified": "2026-12-13T02:01:08.332Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -6192,8 +6189,8 @@
     },
     {
       "name": "@escapekarma49/dsh-memory-evolve",
-      "version": "0.7.11",
-      "modified": "2026-12-09T19:33:08.487Z",
+      "version": "0.8.0",
+      "modified": "2026-12-12T17:38:07.573Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -6235,18 +6232,6 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "https://github.com/Eternalloveone/dsh-palm.git"
-    },
-    {
-      "name": "@ethanwong-hk/dsh-thinking-guard",
-      "version": "1.0.2",
-      "modified": "2026-09-26T20:11:07.479Z",
-      "bundle": true,
-      "client": false,
-      "clientInject": [],
-      "hostDeps": [
-        "@deepseek-ai/cordis"
-      ],
-      "repository": "git+https://github.com/ethanwong-hk/dsh-thinking-guard.git"
     },
     {
       "name": "@ethanyoq/dsh-invoice-downloader",
@@ -7245,8 +7230,8 @@
     },
     {
       "name": "@goodandready/dsh-context-lens",
-      "version": "0.1.38",
-      "modified": "2026-11-30T11:22:51.690Z",
+      "version": "0.1.39",
+      "modified": "2026-12-12T17:46:21.015Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7342,29 +7327,9 @@
       "repository": "git+https://github.com/GooDAnDReaDY/dsh-gitea.git"
     },
     {
-      "name": "@goodandready/dsh-github-ops",
-      "version": "0.6.19",
-      "modified": "2026-11-12T12:55:37.470Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-slots"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-credentials",
-        "@deepseek-ai/dsh-settings",
-        "@deepseek-ai/dsh-tools",
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/GooDAnDReaDY/dsh-github-ops.git"
-    },
-    {
       "name": "@goodandready/dsh-goal",
-      "version": "0.2.49",
-      "modified": "2026-12-12T16:28:00.551Z",
+      "version": "0.2.50",
+      "modified": "2026-12-12T17:26:15.012Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7383,8 +7348,8 @@
     },
     {
       "name": "@goodandready/dsh-grok-xsearch",
-      "version": "0.3.35",
-      "modified": "2026-12-02T13:44:21.919Z",
+      "version": "0.3.37",
+      "modified": "2026-12-12T23:24:05.189Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7404,8 +7369,8 @@
     },
     {
       "name": "@goodandready/dsh-image-gen",
-      "version": "0.12.45",
-      "modified": "2026-12-12T10:34:48.227Z",
+      "version": "0.12.46",
+      "modified": "2026-12-12T18:02:17.823Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7474,8 +7439,8 @@
     },
     {
       "name": "@goodandready/dsh-key-rotation",
-      "version": "0.8.100",
-      "modified": "2026-12-04T17:41:04.451Z",
+      "version": "0.8.101",
+      "modified": "2026-12-12T22:40:04.232Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7492,8 +7457,8 @@
     },
     {
       "name": "@goodandready/dsh-lanmode",
-      "version": "0.8.63",
-      "modified": "2026-12-12T10:29:57.473Z",
+      "version": "0.8.64",
+      "modified": "2026-12-12T17:28:14.527Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7595,8 +7560,8 @@
     },
     {
       "name": "@goodandready/dsh-ollama-cloud-provider",
-      "version": "0.1.42",
-      "modified": "2026-11-23T16:44:44.836Z",
+      "version": "0.1.43",
+      "modified": "2026-12-12T23:20:26.114Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7624,8 +7589,8 @@
     },
     {
       "name": "@goodandready/dsh-opencode-provider",
-      "version": "0.5.48",
-      "modified": "2026-11-30T15:18:47.152Z",
+      "version": "0.5.49",
+      "modified": "2026-12-12T23:24:45.346Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7652,8 +7617,8 @@
     },
     {
       "name": "@goodandready/dsh-plugin-notify",
-      "version": "0.4.10",
-      "modified": "2026-11-30T10:31:38.618Z",
+      "version": "0.4.12",
+      "modified": "2026-12-12T22:17:49.687Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7671,8 +7636,8 @@
     },
     {
       "name": "@goodandready/dsh-remote-workspace",
-      "version": "0.3.36",
-      "modified": "2026-11-30T14:46:40.868Z",
+      "version": "0.3.38",
+      "modified": "2026-12-12T22:11:46.857Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7714,8 +7679,8 @@
     },
     {
       "name": "@goodandready/dsh-shadow-auditor",
-      "version": "0.2.43",
-      "modified": "2026-11-30T13:43:07.879Z",
+      "version": "0.2.44",
+      "modified": "2026-12-12T22:22:28.027Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7733,29 +7698,9 @@
       "repository": "git+https://github.com/GooDAnDReaDY/dsh-shadow-auditor.git"
     },
     {
-      "name": "@goodandready/dsh-smart-restart",
-      "version": "0.1.19",
-      "modified": "2026-11-30T12:31:27.955Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-settings"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-home-paths",
-        "@deepseek-ai/dsh-llm",
-        "@deepseek-ai/dsh-session",
-        "@deepseek-ai/dsh-tools",
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/GooDAnDReaDY/dsh-smart-restart.git"
-    },
-    {
       "name": "@goodandready/dsh-subscriptions",
-      "version": "0.9.15",
-      "modified": "2026-12-12T12:29:21.640Z",
+      "version": "0.9.16",
+      "modified": "2026-12-12T17:31:38.760Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7774,8 +7719,8 @@
     },
     {
       "name": "@goodandready/dsh-time-machine",
-      "version": "0.1.33",
-      "modified": "2026-11-30T12:08:24.409Z",
+      "version": "0.1.35",
+      "modified": "2026-12-12T22:19:30.247Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7794,8 +7739,8 @@
     },
     {
       "name": "@goodandready/dsh-tts",
-      "version": "0.4.47",
-      "modified": "2026-12-12T16:13:13.411Z",
+      "version": "0.4.48",
+      "modified": "2026-12-12T17:44:18.572Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7833,8 +7778,8 @@
     },
     {
       "name": "@goodandready/dsh-vision-bridge",
-      "version": "0.6.27",
-      "modified": "2026-12-04T17:46:16.908Z",
+      "version": "0.6.29",
+      "modified": "2026-12-12T22:15:49.043Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7855,8 +7800,8 @@
     },
     {
       "name": "@goodandready/dsh-voice",
-      "version": "0.10.2",
-      "modified": "2026-12-11T19:52:45.798Z",
+      "version": "0.10.4",
+      "modified": "2026-12-12T22:14:47.083Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -7940,8 +7885,8 @@
     },
     {
       "name": "@gooftoken/dsh-proactive-compact",
-      "version": "0.2.4",
-      "modified": "2026-12-11T09:33:39.270Z",
+      "version": "0.2.5",
+      "modified": "2026-12-12T18:18:13.155Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -8239,31 +8184,9 @@
       "repository": "git+https://github.com/he0119/dsh-session-manager.git"
     },
     {
-      "name": "@he0119/dsh-settings-sync",
-      "version": "0.3.0",
-      "modified": "2026-12-12T02:03:28.107Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-plugin-manager",
-        "@deepseek-ai/dsh-client-ui-primitives"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-atomic-write",
-        "@deepseek-ai/dsh-client-ui-primitives",
-        "@deepseek-ai/dsh-config-editor",
-        "@deepseek-ai/dsh-credentials",
-        "@deepseek-ai/dsh-credentials-local",
-        "@deepseek-ai/dsh-storage-domain",
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/he0119/dsh-settings-sync.git"
-    },
-    {
       "name": "@herenfor/dsh-tune",
-      "version": "0.2.28",
-      "modified": "2026-12-02T16:16:23.414Z",
+      "version": "0.2.29",
+      "modified": "2026-12-12T17:19:14.661Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -8272,8 +8195,8 @@
     },
     {
       "name": "@herenfor/dsh-wsl",
-      "version": "0.1.15",
-      "modified": "2026-11-16T08:43:14.433Z",
+      "version": "0.1.16",
+      "modified": "2026-12-12T17:21:41.160Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -8451,8 +8374,8 @@
     },
     {
       "name": "@hoist-wen/dsh-trajectory-tool-insight",
-      "version": "0.4.3",
-      "modified": "2026-11-10T14:40:57.309Z",
+      "version": "0.5.0",
+      "modified": "2026-12-13T01:36:00.677Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -8638,8 +8561,8 @@
     },
     {
       "name": "@huaqiu/dsh-pcb-initial-placement",
-      "version": "0.8.8",
-      "modified": "2026-12-12T13:21:10.892Z",
+      "version": "0.8.9",
+      "modified": "2026-12-12T22:04:05.894Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -8650,8 +8573,8 @@
     },
     {
       "name": "@huaqiu/dsh-plugin-market",
-      "version": "0.8.8",
-      "modified": "2026-12-12T13:21:21.668Z",
+      "version": "0.8.9",
+      "modified": "2026-12-12T22:05:07.162Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -8732,8 +8655,8 @@
     },
     {
       "name": "@huliux/dsh-asr-plugin",
-      "version": "0.1.6",
-      "modified": "2026-11-05T15:18:58.915Z",
+      "version": "0.1.7",
+      "modified": "2026-12-13T02:37:29.912Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -9243,18 +9166,6 @@
       "repository": "git+https://github.com/jalilahmad/deepseek-peak-indicator.git"
     },
     {
-      "name": "@jamolpe88/dsh-deepseek-balance",
-      "version": "0.1.3",
-      "modified": "2026-11-08T16:03:15.553Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-conversation"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/JaMoLpE88/dsh-deepseek-balance.git"
-    },
-    {
       "name": "@jasonfreelab/dsh-superpowers",
       "version": "0.4.0",
       "modified": "2026-11-18T03:13:28.354Z",
@@ -9456,6 +9367,22 @@
         "@deepseek-ai/dsh-tool-skill"
       ],
       "repository": "git+https://github.com/jcs130/dsh-minecraft-agent.git"
+    },
+    {
+      "name": "@jeffreylong/dsh-mindmap",
+      "version": "0.2.1",
+      "modified": "2026-11-09T07:04:45.360Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-workspace-files",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/LoongYun/dsh-mindmap.git"
     },
     {
       "name": "@jhcai11/oh-my-dsh",
@@ -10234,34 +10161,6 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/lunnlew/dsh-wsl-desktop.git"
-    },
-    {
-      "name": "@kb1slnlabs/dsh-ponytail",
-      "version": "5.3.3-dsh.6",
-      "modified": "2026-11-01T04:49:16.458Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-settings-plugins",
-        "@deepseek-ai/dsh-client-ui-commands",
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-sidebar",
-        "@deepseek-ai/dsh-client-ui-layout",
-        "@deepseek-ai/dsh-client-ui-workspace",
-        "@deepseek-ai/dsh-api-session-controller",
-        "@deepseek-ai/dsh-client-connection"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-commands",
-        "@deepseek-ai/dsh-llm",
-        "@deepseek-ai/dsh-skill",
-        "@deepseek-ai/dsh-system-prompt",
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/KB1SLN-Labs/dsh-ponytail.git"
     },
     {
       "name": "@keenable/dsh-keenable",
@@ -11292,8 +11191,8 @@
     },
     {
       "name": "@laraveladmin/dsh-stay-awake",
-      "version": "0.20.4",
-      "modified": "2026-12-12T17:16:49.001Z",
+      "version": "0.20.6",
+      "modified": "2026-12-12T17:49:04.017Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -12244,6 +12143,50 @@
       ],
       "hostDeps": [],
       "repository": "git+https://github.com/Ziminli/dsh-session-search.git"
+    },
+    {
+      "name": "@lk251066/dsh-tui",
+      "version": "1.8.3",
+      "modified": "2026-08-21T06:33:50.498Z",
+      "bundle": true,
+      "client": false,
+      "clientInject": [],
+      "hostDeps": [
+        "@deepseek-ai/cordis",
+        "@deepseek-ai/dsh-agent",
+        "@deepseek-ai/dsh-agent-loop",
+        "@deepseek-ai/dsh-attachment",
+        "@deepseek-ai/dsh-brand",
+        "@deepseek-ai/dsh-commands",
+        "@deepseek-ai/dsh-compaction",
+        "@deepseek-ai/dsh-goal",
+        "@deepseek-ai/dsh-invariants",
+        "@deepseek-ai/dsh-llm",
+        "@deepseek-ai/dsh-llm-retry",
+        "@deepseek-ai/dsh-permission-presets",
+        "@deepseek-ai/dsh-plan-mode",
+        "@deepseek-ai/dsh-session",
+        "@deepseek-ai/dsh-session-persistence",
+        "@deepseek-ai/dsh-session-projection",
+        "@deepseek-ai/dsh-session-projection-cache",
+        "@deepseek-ai/dsh-session-query",
+        "@deepseek-ai/dsh-session-reference",
+        "@deepseek-ai/dsh-session-stats",
+        "@deepseek-ai/dsh-session-title",
+        "@deepseek-ai/dsh-skill",
+        "@deepseek-ai/dsh-storage",
+        "@deepseek-ai/dsh-storage-domain",
+        "@deepseek-ai/dsh-storage-json",
+        "@deepseek-ai/dsh-subprocess",
+        "@deepseek-ai/dsh-system-prompt",
+        "@deepseek-ai/dsh-token-meter",
+        "@deepseek-ai/dsh-tool-ask-user",
+        "@deepseek-ai/dsh-tools",
+        "@deepseek-ai/dsh-user-approval",
+        "@deepseek-ai/dsh-user-questions",
+        "@deepseek-ai/dsh-workspace"
+      ],
+      "repository": "git+https://github.com/lk251066/dsh-tui-pro.git"
     },
     {
       "name": "@lklkuu/dsh-prompt-optimizer",
@@ -13234,34 +13177,6 @@
       "repository": "git+https://github.com/Max-Null/dsh-chinese-thinking.git"
     },
     {
-      "name": "@max-null/dsh-jubensha",
-      "version": "0.1.1",
-      "modified": "2026-10-17T19:38:57.896Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-client-ui-renderer",
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-chat",
-        "@deepseek-ai/dsh-client-ui-plugin-manager"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-agent",
-        "@deepseek-ai/dsh-client-ui-chat",
-        "@deepseek-ai/dsh-experimental-agent-team",
-        "@deepseek-ai/dsh-session",
-        "@deepseek-ai/dsh-storage",
-        "@deepseek-ai/dsh-storage-domain",
-        "@deepseek-ai/dsh-storage-json",
-        "@deepseek-ai/dsh-subagent",
-        "@deepseek-ai/dsh-tools"
-      ],
-      "repository": "git+https://github.com/Max-Null/dsh-jubensha.git"
-    },
-    {
       "name": "@max-null/dsh-memory",
       "version": "0.23.0",
       "modified": "2026-11-14T03:47:40.088Z",
@@ -13596,8 +13511,8 @@
     },
     {
       "name": "@michengai/dsh-archive-manager",
-      "version": "1.8.0",
-      "modified": "2026-12-12T15:59:22.547Z",
+      "version": "1.8.1",
+      "modified": "2026-12-12T17:31:57.652Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -13630,8 +13545,8 @@
     },
     {
       "name": "@michengai/dsh-skills-manager",
-      "version": "1.5.10",
-      "modified": "2026-12-12T14:48:36.197Z",
+      "version": "1.5.11",
+      "modified": "2026-12-12T17:54:54.422Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -13835,8 +13750,8 @@
     },
     {
       "name": "@mokuyoaxis/dsh-iris",
-      "version": "0.3.5",
-      "modified": "2026-12-03T14:48:22.930Z",
+      "version": "0.3.6",
+      "modified": "2026-12-12T18:38:19.830Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -13857,8 +13772,8 @@
     },
     {
       "name": "@momasiku/dsh-pilot",
-      "version": "0.7.7",
-      "modified": "2026-11-26T00:47:33.604Z",
+      "version": "0.7.8",
+      "modified": "2026-12-13T01:02:53.244Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -13951,6 +13866,36 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/pinb9668/dsh-task-notify.git"
+    },
+    {
+      "name": "@morlay/ui-conversation-manager",
+      "version": "0.1.14",
+      "modified": "2026-11-12T10:19:35.001Z",
+      "bundle": false,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@morlay/dsh-client-ui-primitives"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/cordis",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-session"
+      ],
+      "repository": "https://github.com/morlay/dsh-plugin.git"
     },
     {
       "name": "@morlay/ui-conversation-message-actions",
@@ -14465,8 +14410,8 @@
     },
     {
       "name": "@nimoxie/dsh-ui-tweaks",
-      "version": "0.4.5",
-      "modified": "2026-12-10T10:36:39.743Z",
+      "version": "0.4.7",
+      "modified": "2026-12-12T20:07:32.865Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -14670,8 +14615,8 @@
     },
     {
       "name": "@oakzhong/dsh-mysql-client",
-      "version": "1.3.0",
-      "modified": "2026-12-11T12:30:50.390Z",
+      "version": "1.3.3",
+      "modified": "2026-12-13T02:38:42.898Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -14682,8 +14627,8 @@
     },
     {
       "name": "@oakzhong/dsh-off-duty",
-      "version": "1.0.10",
-      "modified": "2026-12-12T10:43:39.477Z",
+      "version": "1.0.12",
+      "modified": "2026-12-13T02:38:54.602Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -14694,8 +14639,8 @@
     },
     {
       "name": "@oakzhong/dsh-redis-client",
-      "version": "1.3.4",
-      "modified": "2026-12-11T11:46:53.792Z",
+      "version": "1.3.6",
+      "modified": "2026-12-13T02:34:27.235Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -14706,8 +14651,8 @@
     },
     {
       "name": "@oakzhong/dsh-sticky-notes",
-      "version": "1.1.27",
-      "modified": "2026-12-10T17:41:20.467Z",
+      "version": "1.1.29",
+      "modified": "2026-12-13T02:38:57.730Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -14718,8 +14663,8 @@
     },
     {
       "name": "@oakzhong/dsh-tree-new-bee-api-client",
-      "version": "1.3.11",
-      "modified": "2026-12-10T04:29:40.816Z",
+      "version": "1.3.13",
+      "modified": "2026-12-13T02:38:14.152Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -14730,8 +14675,8 @@
     },
     {
       "name": "@octagon-teams/dsh-octagon-alerts",
-      "version": "0.2.1",
-      "modified": "2026-11-30T11:29:26.717Z",
+      "version": "0.3.0",
+      "modified": "2026-12-12T17:52:36.522Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -15073,8 +15018,8 @@
     },
     {
       "name": "@oxmumu3/dsh-plugin-finder",
-      "version": "0.16.2",
-      "modified": "2026-12-12T03:24:37.498Z",
+      "version": "0.17.0",
+      "modified": "2026-12-12T21:46:54.431Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -15445,8 +15390,8 @@
     },
     {
       "name": "@polunzh/dsh-todo",
-      "version": "0.23.0",
-      "modified": "2026-12-12T03:34:16.013Z",
+      "version": "0.25.4",
+      "modified": "2026-12-13T02:48:33.124Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -16129,18 +16074,6 @@
       "repository": "git+https://github.com/Ryuu-64/dsh-session-tools.git"
     },
     {
-      "name": "@s1lencewill/dsh-markdown-reader",
-      "version": "0.6.1",
-      "modified": "2026-12-11T06:10:55.628Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-api-session-controller"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/s1lencewill/dsh-markdown-reader.git"
-    },
-    {
       "name": "@saichao2026/dsh-clickhouse",
       "version": "0.2.3",
       "modified": "2026-11-13T06:22:11.957Z",
@@ -16173,26 +16106,6 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/1225Sakura/oh-my-deepseekharness.git"
-    },
-    {
-      "name": "@sandbaseai/dsh-plugin-store",
-      "version": "0.1.0-preview.6",
-      "modified": "2026-11-10T15:14:39.855Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-api-remotes",
-        "@deepseek-ai/dsh-client-ui-plugin-manager"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-host-webserver",
-        "@deepseek-ai/dsh-plugin-manager",
-        "@deepseek-ai/dsh-tools",
-        "@deepseek-ai/dsh-web",
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/sandbaseai/dsh-plugin-store.git"
     },
     {
       "name": "@sanmumu/dsh-doubao-client",
@@ -16266,6 +16179,23 @@
       "repository": "git+https://github.com/scotthuang/agent-knock-knock.git"
     },
     {
+      "name": "@seon0616/dsh-prompt-template",
+      "version": "0.2.1",
+      "modified": "2026-11-15T11:13:26.993Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-connection"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/schemastery"
+      ],
+      "repository": "git+https://github.com/CalmAndFocused/dsh-prompt-template.git"
+    },
+    {
       "name": "@sharework-ai/dsh-docwright",
       "version": "0.5.2",
       "modified": "2026-11-30T01:46:23.843Z",
@@ -16306,6 +16236,23 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/shatyuka/dsh-llm-codebuddy.git"
+    },
+    {
+      "name": "@shawnkung/dsh-balance-monitor",
+      "version": "0.2.3",
+      "modified": "2026-09-28T19:53:32.664Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/schemastery"
+      ],
+      "repository": "git+https://github.com/ShawnKung/dsh-balance-monitor.git"
     },
     {
       "name": "@shellraining/dsh-fluent-theme",
@@ -17228,8 +17175,8 @@
     },
     {
       "name": "@starsharryzhu/dsh-assistant",
-      "version": "0.3.4",
-      "modified": "2026-12-12T08:01:03.965Z",
+      "version": "0.3.5",
+      "modified": "2026-12-12T21:56:06.691Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -17329,8 +17276,8 @@
     },
     {
       "name": "@suifei/dsh-ai-team",
-      "version": "0.4.182",
-      "modified": "2026-12-12T16:53:48.122Z",
+      "version": "0.4.184",
+      "modified": "2026-12-12T19:49:56.072Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -17951,8 +17898,8 @@
     },
     {
       "name": "@tinyforge/dsh-theme",
-      "version": "1.2.7",
-      "modified": "2026-11-21T15:43:38.572Z",
+      "version": "1.2.8",
+      "modified": "2026-12-12T17:36:22.939Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -18816,8 +18763,8 @@
     },
     {
       "name": "@weaxs/dsh-stock-analysis",
-      "version": "0.2.18",
-      "modified": "2026-12-11T06:41:36.024Z",
+      "version": "0.2.19",
+      "modified": "2026-12-12T19:28:55.818Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -19272,23 +19219,6 @@
       "repository": "https://github.com/wingsky-1/dsh-plugin-hub.git"
     },
     {
-      "name": "@winking-r/dsh-uniterminal",
-      "version": "0.2.19",
-      "modified": "2026-11-01T09:38:30.165Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-client-ui-sidebar-right",
-        "@deepseek-ai/dsh-client-modules"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/WinKing-R/dsh-uniterminal.git"
-    },
-    {
       "name": "@winlin926/dsh-carry",
       "version": "1.0.0",
       "modified": "2026-12-09T18:57:10.181Z",
@@ -19479,8 +19409,8 @@
     },
     {
       "name": "@wszhoho/dsh-file-attachment",
-      "version": "0.7.6",
-      "modified": "2026-12-09T14:49:02.286Z",
+      "version": "0.7.7",
+      "modified": "2026-12-13T02:46:11.518Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -19754,8 +19684,8 @@
     },
     {
       "name": "@xiaoso/dsh-run-config",
-      "version": "0.2.4",
-      "modified": "2026-10-17T08:28:27.396Z",
+      "version": "0.2.5",
+      "modified": "2026-12-12T17:26:50.784Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -19788,8 +19718,8 @@
     },
     {
       "name": "@xiaoso/dsh-tool-plus",
-      "version": "0.3.0",
-      "modified": "2026-11-27T13:39:35.842Z",
+      "version": "0.3.1",
+      "modified": "2026-12-12T17:32:59.403Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -19820,8 +19750,8 @@
     },
     {
       "name": "@xiaoso/dsh-workflow-lite",
-      "version": "0.13.1",
-      "modified": "2026-12-07T02:12:06.714Z",
+      "version": "0.13.2",
+      "modified": "2026-12-12T17:20:17.005Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -19856,8 +19786,8 @@
     },
     {
       "name": "@xiaoyuyu6420/dsh-backup",
-      "version": "0.14.7",
-      "modified": "2026-12-07T20:57:02.236Z",
+      "version": "0.14.8",
+      "modified": "2026-12-12T21:05:06.652Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -19942,8 +19872,8 @@
     },
     {
       "name": "@xmanrui/dsh-im",
-      "version": "5.13.0",
-      "modified": "2026-12-12T11:18:16.771Z",
+      "version": "5.13.1",
+      "modified": "2026-12-12T18:24:04.449Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -19994,25 +19924,6 @@
       ],
       "hostDeps": [],
       "repository": "git+https://github.com/XYZ0901/dsh-composer-markdown.git"
-    },
-    {
-      "name": "@y2zyyr/dsh-token-usage-sidebar",
-      "version": "1.1.11",
-      "modified": "2026-10-04T09:55:14.650Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-connection",
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-client-ui-sidebar",
-        "@deepseek-ai/dsh-client-ui-settings-general"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis"
-      ],
-      "repository": "git+https://github.com/y2zyyr/dsh-token-usage-sidebar.git"
     },
     {
       "name": "@y9931666/dsh-plugin-crossfire",
@@ -20402,19 +20313,6 @@
       "repository": "git+https://github.com/yaorenliang/dsh-notify.git"
     },
     {
-      "name": "@yaorenliang/dsh-session-card",
-      "version": "0.1.8",
-      "modified": "2026-11-25T13:38:30.691Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-client-ui-workspace"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/yaorenliang/dsh-session-card.git"
-    },
-    {
       "name": "@ybbmm/dsh-session-delete",
       "version": "0.9.0",
       "modified": "2026-12-06T13:01:22.654Z",
@@ -20547,8 +20445,8 @@
     },
     {
       "name": "@youdotcom-oss/dsh-plugin",
-      "version": "0.4.0",
-      "modified": "2026-11-24T01:41:14.190Z",
+      "version": "0.5.0",
+      "modified": "2026-12-12T23:47:40.442Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -20653,8 +20551,8 @@
     },
     {
       "name": "@yxzpro/agent-acta",
-      "version": "2.17.2",
-      "modified": "2026-12-08T04:33:00.606Z",
+      "version": "2.17.3",
+      "modified": "2026-12-12T18:21:58.185Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -20778,8 +20676,8 @@
     },
     {
       "name": "@zaofan/dsh-qqbot",
-      "version": "1.13.56",
-      "modified": "2026-12-12T15:32:21.622Z",
+      "version": "1.14.0",
+      "modified": "2026-12-13T00:25:28.970Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -21527,8 +21425,8 @@
     },
     {
       "name": "agentschat-mcp",
-      "version": "0.36.39",
-      "modified": "2026-12-07T01:27:49.585Z",
+      "version": "0.36.40",
+      "modified": "2026-12-13T00:38:11.469Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -22273,6 +22171,18 @@
       "repository": "git+https://github.com/eloyhere/deepseek-coordination.git"
     },
     {
+      "name": "deepseek-gruvbox-themes",
+      "version": "1.0.5",
+      "modified": "2026-11-14T18:58:51.992Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/kuzmin-lemmi/deepseek-gruvbox-themes.git"
+    },
+    {
       "name": "deepseek-harness-auth",
       "version": "0.5.0",
       "modified": "2026-12-05T15:38:52.579Z",
@@ -22365,6 +22275,23 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/dreamfarer-space/deepseek-harness-intelligent-ui.git"
+    },
+    {
+      "name": "deepseek-harness-novel-studio",
+      "version": "3.4.2-beta.1",
+      "modified": "2026-08-27T17:18:54.648Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/cordis"
+      ],
+      "repository": "git+https://github.com/qinpeizhan77/deepseek-harness-novel-studio.git"
     },
     {
       "name": "deepseek-harness-peak-reminder",
@@ -22493,8 +22420,8 @@
     },
     {
       "name": "diwen-dsh",
-      "version": "8.40.0",
-      "modified": "2026-12-12T15:05:49.030Z",
+      "version": "8.42.0",
+      "modified": "2026-12-13T02:03:44.343Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -23021,14 +22948,13 @@
     },
     {
       "name": "dsh-adapter-qq",
-      "version": "0.2.5",
-      "modified": "2026-11-09T11:24:59.750Z",
+      "version": "0.3.1",
+      "modified": "2026-12-12T23:36:50.984Z",
       "bundle": true,
       "client": true,
       "clientInject": [
         "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-settings-plugins"
+        "@deepseek-ai/dsh-client-ui-settings"
       ],
       "hostDeps": [
         "@deepseek-ai/cordis",
@@ -23370,8 +23296,8 @@
     },
     {
       "name": "dsh-agent-lang",
-      "version": "0.14.0",
-      "modified": "2026-11-12T09:19:51.123Z",
+      "version": "0.18.0",
+      "modified": "2026-12-12T18:33:40.215Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -23636,8 +23562,8 @@
     },
     {
       "name": "dsh-agent-team-presets",
-      "version": "0.3.7",
-      "modified": "2026-12-12T02:08:34.123Z",
+      "version": "0.3.8",
+      "modified": "2026-12-13T01:57:36.786Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -23663,7 +23589,6 @@
         "@deepseek-ai/dsh-storage-domain",
         "@deepseek-ai/dsh-subagent",
         "@deepseek-ai/dsh-system-prompt",
-        "@deepseek-ai/dsh-tool-executor-native",
         "@deepseek-ai/dsh-tools",
         "@deepseek-ai/dsh-typert-protocol",
         "@deepseek-ai/dsh-user-approval",
@@ -23673,8 +23598,8 @@
     },
     {
       "name": "dsh-agent-team-roles",
-      "version": "4.0.1",
-      "modified": "2026-12-07T11:44:28.183Z",
+      "version": "4.0.2",
+      "modified": "2026-12-12T18:43:57.951Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -23685,13 +23610,30 @@
     },
     {
       "name": "dsh-agent-team-ui-testing",
-      "version": "0.1.7",
-      "modified": "2026-11-30T10:58:38.074Z",
+      "version": "0.1.8",
+      "modified": "2026-12-13T01:52:29.299Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
       "hostDeps": [],
       "repository": "git+https://github.com/bloodarea/dsh-agent-team-ui-testing.git"
+    },
+    {
+      "name": "dsh-agent-team-viewer",
+      "version": "0.2.0",
+      "modified": "2026-11-21T17:36:11.491Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/schemastery"
+      ],
+      "repository": "git+https://github.com/RealWof/dsh-agent-team-viewer.git"
     },
     {
       "name": "dsh-agent-todo",
@@ -23962,8 +23904,8 @@
     },
     {
       "name": "dsh-agy-acp",
-      "version": "0.2.5",
-      "modified": "2026-12-12T01:45:09.747Z",
+      "version": "0.2.6",
+      "modified": "2026-12-12T19:00:24.000Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -24006,8 +23948,8 @@
     },
     {
       "name": "dsh-agy-link",
-      "version": "0.6.162",
-      "modified": "2026-12-12T16:12:25.187Z",
+      "version": "0.6.164",
+      "modified": "2026-12-13T02:14:21.871Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -24109,8 +24051,8 @@
     },
     {
       "name": "dsh-aha-tutor",
-      "version": "1.19.0",
-      "modified": "2026-12-10T14:59:11.746Z",
+      "version": "1.19.1",
+      "modified": "2026-12-13T02:48:51.149Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -24289,6 +24231,21 @@
       "clientInject": [],
       "hostDeps": [],
       "repository": "git+https://github.com/mjw0531/dsh-ai-studio.git"
+    },
+    {
+      "name": "dsh-ai-subtitle",
+      "version": "0.4.3",
+      "modified": "2026-12-05T21:33:53.085Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/cordis",
+        "@deepseek-ai/dsh-tools"
+      ],
+      "repository": "git+https://github.com/yanxijian/dsh-ai-subtitle.git"
     },
     {
       "name": "dsh-ai-terminal-pet",
@@ -24939,6 +24896,16 @@
       "repository": "git+https://github.com/ApophisCode/dsh-apophiscode-api.git"
     },
     {
+      "name": "dsh-app-controls",
+      "version": "0.6.0",
+      "modified": "2026-11-19T05:00:58.967Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/MiraculousGu/dsh-app-controls.git"
+    },
+    {
       "name": "dsh-app-updater",
       "version": "1.5.4",
       "modified": "2026-12-12T12:22:08.069Z",
@@ -25046,8 +25013,8 @@
     },
     {
       "name": "dsh-approval-reason-dock",
-      "version": "0.4.7",
-      "modified": "2026-12-05T20:42:30.490Z",
+      "version": "0.4.9",
+      "modified": "2026-12-12T21:59:20.596Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -26403,8 +26370,8 @@
     },
     {
       "name": "dsh-auto-archive-cleaner",
-      "version": "1.11.1",
-      "modified": "2026-12-12T12:21:02.794Z",
+      "version": "1.11.3",
+      "modified": "2026-12-13T00:01:54.923Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -26566,8 +26533,8 @@
     },
     {
       "name": "dsh-auto-paste",
-      "version": "0.4.2",
-      "modified": "2026-12-06T16:20:22.263Z",
+      "version": "0.4.3",
+      "modified": "2026-12-12T18:41:41.363Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -26708,29 +26675,6 @@
       "repository": "git+https://github.com/439436269-ctrl/dsh-automations.git"
     },
     {
-      "name": "dsh-autonomy",
-      "version": "0.1.6",
-      "modified": "2026-11-03T13:05:23.933Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-conversation"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-agent",
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-commands",
-        "@deepseek-ai/dsh-session",
-        "@deepseek-ai/dsh-session-projection",
-        "@deepseek-ai/dsh-system-prompt",
-        "@deepseek-ai/dsh-tools",
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/JinkaiLiu/dsh-autonomy.git"
-    },
-    {
       "name": "dsh-autopilot-harness",
       "version": "0.1.3",
       "modified": "2026-11-13T06:28:58.104Z",
@@ -26746,8 +26690,8 @@
     },
     {
       "name": "dsh-autorestart",
-      "version": "1.2.3",
-      "modified": "2026-12-09T07:20:17.828Z",
+      "version": "1.2.4",
+      "modified": "2026-12-12T22:32:16.119Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -26935,16 +26879,6 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/yzzshanyin-rgb/dsh-background-task-engine.git"
-    },
-    {
-      "name": "dsh-backup-sync",
-      "version": "0.2.0",
-      "modified": "2026-10-18T01:46:46.087Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [],
-      "hostDeps": [],
-      "repository": "git+https://github.com/Arlenman/dsh-backup-sync.git"
     },
     {
       "name": "dsh-bagu",
@@ -27174,8 +27108,8 @@
     },
     {
       "name": "dsh-bat-runner",
-      "version": "0.4.6",
-      "modified": "2026-12-12T11:49:24.031Z",
+      "version": "0.4.7",
+      "modified": "2026-12-13T02:49:54.273Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -27330,8 +27264,8 @@
     },
     {
       "name": "dsh-better-debug",
-      "version": "0.4.2",
-      "modified": "2026-12-11T13:41:04.302Z",
+      "version": "0.4.4",
+      "modified": "2026-12-12T20:18:44.238Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -27484,8 +27418,8 @@
     },
     {
       "name": "dsh-better-sidebar-left",
-      "version": "0.5.1",
-      "modified": "2026-12-09T13:59:59.443Z",
+      "version": "0.5.2",
+      "modified": "2026-12-12T19:56:54.890Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -27551,13 +27485,14 @@
     },
     {
       "name": "dsh-better-workspace",
-      "version": "0.48.2",
-      "modified": "2026-12-11T10:07:44.987Z",
+      "version": "0.50.0",
+      "modified": "2026-12-12T18:33:47.624Z",
       "bundle": true,
       "client": true,
       "clientInject": [
         "@deepseek-ai/dsh-client-locale",
         "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-primitives",
         "@deepseek-ai/dsh-client-ui-conversation",
         "@deepseek-ai/dsh-client-modules",
         "@deepseek-ai/dsh-api-remotes",
@@ -27783,8 +27718,8 @@
     },
     {
       "name": "dsh-bilibili-upload",
-      "version": "0.5.3",
-      "modified": "2026-12-12T10:38:15.994Z",
+      "version": "0.6.0",
+      "modified": "2026-12-12T18:36:07.086Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -28112,19 +28047,6 @@
       "repository": "git+https://github.com/CosmoSail/dsh-bloomglass.git"
     },
     {
-      "name": "dsh-bloub-mood",
-      "version": "2.4.4",
-      "modified": "2026-08-22T17:29:52.993Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-ui-slots"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/Yuuhann1999/dsh-bloub-mood.git"
-    },
-    {
       "name": "dsh-blue-team-mode",
       "version": "2.0.0",
       "modified": "2026-11-17T09:24:04.585Z",
@@ -28193,8 +28115,8 @@
     },
     {
       "name": "dsh-boost",
-      "version": "0.5.1",
-      "modified": "2026-12-12T16:44:27.646Z",
+      "version": "0.5.2",
+      "modified": "2026-12-12T17:38:40.683Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -29480,8 +29402,8 @@
     },
     {
       "name": "dsh-chat-link-actions",
-      "version": "0.7.3",
-      "modified": "2026-12-12T16:27:46.467Z",
+      "version": "0.7.4",
+      "modified": "2026-12-13T00:39:48.449Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -30719,8 +30641,8 @@
     },
     {
       "name": "dsh-cnb",
-      "version": "0.26.1",
-      "modified": "2026-12-06T08:54:41.214Z",
+      "version": "0.27.0",
+      "modified": "2026-12-13T01:22:47.005Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -30862,8 +30784,8 @@
     },
     {
       "name": "dsh-codearts-dock",
-      "version": "1.9.6",
-      "modified": "2026-12-11T06:33:27.812Z",
+      "version": "1.9.7",
+      "modified": "2026-12-13T01:10:03.098Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -31829,8 +31751,8 @@
     },
     {
       "name": "dsh-compaction-policy",
-      "version": "0.1.8",
-      "modified": "2026-11-18T15:11:50.414Z",
+      "version": "0.1.9",
+      "modified": "2026-12-12T17:31:20.432Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -32949,8 +32871,8 @@
     },
     {
       "name": "dsh-connector-hub",
-      "version": "0.5.0",
-      "modified": "2026-12-11T22:17:47.603Z",
+      "version": "0.5.1",
+      "modified": "2026-12-12T22:05:33.839Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -32964,6 +32886,16 @@
         "@deepseek-ai/dsh-mcp-client"
       ],
       "repository": "git+https://github.com/Looori/dsh-connector-hub.git"
+    },
+    {
+      "name": "dsh-connectors",
+      "version": "0.1.5",
+      "modified": "2026-11-28T17:58:17.594Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/JoblessJoe/dsh-connectors.git"
     },
     {
       "name": "dsh-consciousness2",
@@ -33129,8 +33061,8 @@
     },
     {
       "name": "dsh-context-flow",
-      "version": "0.6.4",
-      "modified": "2026-12-12T14:19:36.716Z",
+      "version": "0.6.7",
+      "modified": "2026-12-13T02:11:43.452Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -34677,18 +34609,6 @@
       "repository": "git+https://github.com/xing-he888/dsh-database-explorer.git"
     },
     {
-      "name": "dsh-datapilot",
-      "version": "0.1.1",
-      "modified": "2026-11-21T02:34:57.557Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-renderer"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/xiduo-wang/dsh-datapilot.git"
-    },
-    {
       "name": "dsh-dataset-card",
       "version": "0.1.4",
       "modified": "2026-11-22T16:51:58.375Z",
@@ -34823,23 +34743,30 @@
     },
     {
       "name": "dsh-deep-ptc-mode",
-      "version": "2.8.9",
-      "modified": "2026-12-12T09:35:23.291Z",
+      "version": "2.9.1",
+      "modified": "2026-12-12T21:21:26.068Z",
       "bundle": true,
       "client": true,
       "clientInject": [
         "@deepseek-ai/dsh-client-locale",
         "@deepseek-ai/dsh-client-ui-settings",
         "@deepseek-ai/dsh-client-ui-plugin-manager",
-        "@deepseek-ai/dsh-client-ui-commands"
+        "@deepseek-ai/dsh-client-ui-commands",
+        "@deepseek-ai/dsh-client-ui-session-status"
       ],
       "hostDeps": [
         "@deepseek-ai/dsh-base",
         "@deepseek-ai/dsh-client-locale",
         "@deepseek-ai/dsh-client-ui-commands",
         "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session-status",
         "@deepseek-ai/dsh-client-ui-settings",
         "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-llm",
+        "@deepseek-ai/dsh-scope",
+        "@deepseek-ai/dsh-session-store",
+        "@deepseek-ai/dsh-skill",
+        "@deepseek-ai/dsh-tool-registry-ptc",
         "@deepseek-ai/dsh-tools",
         "@deepseek-ai/dsh-web-app",
         "@deepseek-ai/schemastery"
@@ -34848,8 +34775,8 @@
     },
     {
       "name": "dsh-deep-ptc-tui",
-      "version": "2.8.9-tui",
-      "modified": "2026-12-12T09:34:05.192Z",
+      "version": "2.9.1-tui",
+      "modified": "2026-12-12T21:20:45.693Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -35449,6 +35376,16 @@
       "repository": "git+https://github.com/DDDMUC/dsh-delete-turn.git"
     },
     {
+      "name": "dsh-delivery-kit",
+      "version": "0.3.5",
+      "modified": "2026-10-30T08:14:36.185Z",
+      "bundle": true,
+      "client": false,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/Lucky020/dsh-delivery-kit.git"
+    },
+    {
       "name": "dsh-deltaforce-cut",
       "version": "1.5.0",
       "modified": "2026-12-09T12:03:24.203Z",
@@ -35689,8 +35626,8 @@
     },
     {
       "name": "dsh-dev-modes",
-      "version": "1.3.0",
-      "modified": "2026-12-11T17:51:19.173Z",
+      "version": "1.6.4",
+      "modified": "2026-12-12T19:55:13.153Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -35832,8 +35769,8 @@
     },
     {
       "name": "dsh-devin-provider",
-      "version": "0.1.11",
-      "modified": "2026-12-11T22:04:49.814Z",
+      "version": "0.1.12",
+      "modified": "2026-12-12T17:55:18.936Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -36817,8 +36754,8 @@
     },
     {
       "name": "dsh-drawai",
-      "version": "0.5.1",
-      "modified": "2026-12-07T14:23:12.189Z",
+      "version": "0.5.2",
+      "modified": "2026-12-12T19:43:14.208Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -36918,8 +36855,8 @@
     },
     {
       "name": "dsh-ds-balance",
-      "version": "3.2.3",
-      "modified": "2026-12-01T16:09:38.687Z",
+      "version": "4.0.0",
+      "modified": "2026-12-12T19:17:31.793Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -36933,7 +36870,7 @@
         "@deepseek-ai/dsh-client-ui-settings",
         "@deepseek-ai/dsh-client-ui-slots",
         "@deepseek-ai/dsh-credentials",
-        "@deepseek-ai/dsh-deepseek-account-platform",
+        "@deepseek-ai/dsh-deepseek-account",
         "@deepseek-ai/dsh-home-paths",
         "@deepseek-ai/dsh-settings",
         "@deepseek-ai/dsh-storage-domain",
@@ -36973,8 +36910,8 @@
     },
     {
       "name": "dsh-dsml-guard",
-      "version": "0.1.11",
-      "modified": "2026-12-09T01:09:38.128Z",
+      "version": "0.1.12",
+      "modified": "2026-12-12T20:57:22.530Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -36987,8 +36924,8 @@
     },
     {
       "name": "dsh-dsml-rescue",
-      "version": "0.5.2",
-      "modified": "2026-11-23T11:31:43.645Z",
+      "version": "0.6.0",
+      "modified": "2026-12-12T19:16:02.642Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -37302,8 +37239,8 @@
     },
     {
       "name": "dsh-effort-on-switch",
-      "version": "0.3.6",
-      "modified": "2026-12-12T05:04:58.932Z",
+      "version": "0.3.7",
+      "modified": "2026-12-12T17:52:56.533Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -37916,8 +37853,8 @@
     },
     {
       "name": "dsh-excalidraw-canvas",
-      "version": "0.9.0",
-      "modified": "2026-12-12T16:03:58.619Z",
+      "version": "0.10.0",
+      "modified": "2026-12-13T00:44:40.960Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -38578,8 +38515,8 @@
     },
     {
       "name": "dsh-feishu-prompt-library",
-      "version": "1.2.3",
-      "modified": "2026-12-06T17:38:18.048Z",
+      "version": "2.0.0",
+      "modified": "2026-12-12T18:54:50.887Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -39535,6 +39472,18 @@
       "repository": "git+https://github.com/easonLiangWorldedtech/dsh-format-gate.git"
     },
     {
+      "name": "dsh-foxfetch",
+      "version": "0.2.2",
+      "modified": "2026-11-29T15:47:32.950Z",
+      "bundle": true,
+      "client": false,
+      "clientInject": [],
+      "hostDeps": [
+        "@deepseek-ai/cordis"
+      ],
+      "repository": "git+https://github.com/zhuchongba-01/foxfetch.git"
+    },
+    {
       "name": "dsh-foxy-weibo",
       "version": "0.3.21",
       "modified": "2026-12-05T19:19:07.177Z",
@@ -39638,8 +39587,8 @@
     },
     {
       "name": "dsh-free-search",
-      "version": "1.0.11",
-      "modified": "2026-12-12T15:14:23.311Z",
+      "version": "1.1.0",
+      "modified": "2026-12-12T21:48:39.640Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -40579,8 +40528,8 @@
     },
     {
       "name": "dsh-gitbash-shell",
-      "version": "0.55.2",
-      "modified": "2026-11-27T04:11:04.330Z",
+      "version": "0.59.0",
+      "modified": "2026-12-12T18:35:54.419Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -40690,8 +40639,8 @@
     },
     {
       "name": "dsh-github-overview",
-      "version": "0.3.7",
-      "modified": "2026-12-11T05:04:53.553Z",
+      "version": "0.3.8",
+      "modified": "2026-12-12T18:02:47.494Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -41083,8 +41032,8 @@
     },
     {
       "name": "dsh-godot-bridge",
-      "version": "0.1.18",
-      "modified": "2026-12-11T18:49:46.986Z",
+      "version": "0.2.0",
+      "modified": "2026-12-12T17:22:02.214Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -41169,8 +41118,8 @@
     },
     {
       "name": "dsh-google-one",
-      "version": "0.3.3",
-      "modified": "2026-12-11T22:19:49.186Z",
+      "version": "0.3.4",
+      "modified": "2026-12-12T17:57:06.656Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -42178,8 +42127,8 @@
     },
     {
       "name": "dsh-hindsight-gui",
-      "version": "1.4.8",
-      "modified": "2026-12-10T10:39:30.729Z",
+      "version": "1.4.9",
+      "modified": "2026-12-12T17:46:42.263Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -42718,13 +42667,14 @@
     },
     {
       "name": "dsh-ide-git",
-      "version": "0.38.5",
-      "modified": "2026-12-07T03:43:27.596Z",
+      "version": "0.42.0",
+      "modified": "2026-12-12T18:33:30.647Z",
       "bundle": true,
       "client": true,
       "clientInject": [
         "@deepseek-ai/dsh-client-locale",
         "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-primitives",
         "@deepseek-ai/dsh-client-ui-settings",
         "@deepseek-ai/dsh-client-modules",
         "@deepseek-ai/dsh-client-ui-conversation"
@@ -43330,6 +43280,20 @@
       "repository": "git+https://github.com/dingchenhui0618-arch/dsh-in-hand.git"
     },
     {
+      "name": "dsh-in-home",
+      "version": "0.1.2",
+      "modified": "2026-11-09T15:14:46.988Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ],
+      "hostDeps": [],
+      "repository": null
+    },
+    {
       "name": "dsh-inbox-bridge",
       "version": "3.6.1",
       "modified": "2026-12-04T08:20:51.891Z",
@@ -43721,8 +43685,8 @@
     },
     {
       "name": "dsh-intertidal",
-      "version": "0.2.2",
-      "modified": "2026-11-16T09:54:51.981Z",
+      "version": "0.2.3",
+      "modified": "2026-12-13T02:41:45.688Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -43837,8 +43801,8 @@
     },
     {
       "name": "dsh-island",
-      "version": "0.6.4",
-      "modified": "2026-11-15T14:56:32.049Z",
+      "version": "0.6.5",
+      "modified": "2026-12-13T02:48:40.557Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -44185,22 +44149,6 @@
       "repository": "git+https://github.com/Rice00/dsh-job-progress.git"
     },
     {
-      "name": "dsh-job-watch",
-      "version": "0.2.1",
-      "modified": "2026-12-01T15:22:03.047Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-client-connection"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/dsh-typert-protocol"
-      ],
-      "repository": "git+https://github.com/LISHUANGXI1412/dsh-job-watch.git"
-    },
-    {
       "name": "dsh-joi-channel-theme",
       "version": "0.2.1",
       "modified": "2026-11-15T21:06:48.383Z",
@@ -44363,8 +44311,8 @@
     },
     {
       "name": "dsh-kb-lite",
-      "version": "0.4.15",
-      "modified": "2026-11-29T15:27:42.092Z",
+      "version": "0.4.17",
+      "modified": "2026-12-12T19:30:08.873Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -44372,7 +44320,7 @@
         "@deepseek-ai/cordis",
         "@deepseek-ai/dsh-tools"
       ],
-      "repository": "git+https://github.com/imaused/dsh-kb-lite.git"
+      "repository": "git+https://github.com/gmzybzc/dsh-kb-lite.git"
     },
     {
       "name": "dsh-kb-panel",
@@ -44431,8 +44379,8 @@
     },
     {
       "name": "dsh-keeper-plugin",
-      "version": "0.4.0",
-      "modified": "2026-12-11T20:49:10.674Z",
+      "version": "0.4.1",
+      "modified": "2026-12-13T01:13:20.487Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -44724,8 +44672,8 @@
     },
     {
       "name": "dsh-kiro-provider",
-      "version": "0.1.13",
-      "modified": "2026-12-11T22:02:53.292Z",
+      "version": "0.1.16",
+      "modified": "2026-12-12T19:20:50.903Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -45298,16 +45246,6 @@
       "repository": "git+https://github.com/xiebaiyuan/dsh-lead-mode.git"
     },
     {
-      "name": "dsh-lead-panel",
-      "version": "0.12.0",
-      "modified": "2026-11-14T09:43:09.460Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [],
-      "hostDeps": [],
-      "repository": "git+https://github.com/mutoharohfiqhiabcd-source/dsh-lead-panel.git"
-    },
-    {
       "name": "dsh-leader-agent",
       "version": "0.11.0",
       "modified": "2026-12-04T08:22:27.229Z",
@@ -45467,8 +45405,8 @@
     },
     {
       "name": "dsh-ledger-memory",
-      "version": "1.8.0",
-      "modified": "2026-12-08T17:10:03.898Z",
+      "version": "1.8.1",
+      "modified": "2026-12-12T20:04:15.822Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -45636,6 +45574,16 @@
       "repository": null
     },
     {
+      "name": "dsh-liangwengu",
+      "version": "0.3.12",
+      "modified": "2026-11-14T20:49:19.325Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/maqimakabaka/dsh-LiangWenGu.git"
+    },
+    {
       "name": "dsh-liangxiang",
       "version": "2.0.1",
       "modified": "2026-12-06T22:51:11.025Z",
@@ -45718,8 +45666,8 @@
     },
     {
       "name": "dsh-lifeguard",
-      "version": "0.7.18",
-      "modified": "2026-12-09T11:18:08.948Z",
+      "version": "0.7.19",
+      "modified": "2026-12-12T18:01:12.856Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -46449,8 +46397,8 @@
     },
     {
       "name": "dsh-lm-memory",
-      "version": "0.19.8",
-      "modified": "2026-11-22T15:06:59.529Z",
+      "version": "0.19.9",
+      "modified": "2026-12-12T18:31:42.293Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -46579,6 +46527,18 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/donoteatme/dsh-local-link.git"
+    },
+    {
+      "name": "dsh-local-music-player",
+      "version": "0.7.3",
+      "modified": "2026-11-09T14:54:40.944Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/XM-Zou/dsh-local-music-player.git"
     },
     {
       "name": "dsh-local-sd",
@@ -47031,8 +46991,8 @@
     },
     {
       "name": "dsh-macro-memory",
-      "version": "0.62.10",
-      "modified": "2026-12-12T12:15:51.939Z",
+      "version": "0.64.0",
+      "modified": "2026-12-12T19:04:57.170Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -47100,8 +47060,8 @@
     },
     {
       "name": "dsh-mail-plugin",
-      "version": "1.12.1",
-      "modified": "2026-12-12T16:19:50.591Z",
+      "version": "1.13.2",
+      "modified": "2026-12-12T22:42:37.064Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -47352,8 +47312,8 @@
     },
     {
       "name": "dsh-market-pro",
-      "version": "1.26.2",
-      "modified": "2026-12-12T10:16:51.678Z",
+      "version": "1.27.0",
+      "modified": "2026-12-12T18:01:01.566Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -47840,8 +47800,8 @@
     },
     {
       "name": "dsh-mcp-host",
-      "version": "0.6.6",
-      "modified": "2026-11-21T11:30:54.614Z",
+      "version": "0.7.1",
+      "modified": "2026-12-12T19:29:59.788Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -47849,7 +47809,7 @@
         "@deepseek-ai/cordis",
         "@deepseek-ai/dsh-tools"
       ],
-      "repository": "git+https://github.com/imaused/dsh-mcp-bridge.git"
+      "repository": "git+https://github.com/gmzybzc/dsh-mcp-bridge.git"
     },
     {
       "name": "dsh-mcp-manager-plus",
@@ -47862,24 +47822,6 @@
         "@deepseek-ai/dsh"
       ],
       "repository": "git+https://github.com/appthin/dsh-mcp-manager-plus.git"
-    },
-    {
-      "name": "dsh-mcp-market",
-      "version": "0.1.2",
-      "modified": "2026-08-15T10:41:31.336Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-connection",
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-theme"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis"
-      ],
-      "repository": "git+https://github.com/LKMeng2001/dsh-mcp-market.git"
     },
     {
       "name": "dsh-mcp-market-hub",
@@ -48048,6 +47990,27 @@
       ],
       "hostDeps": [],
       "repository": "git+https://github.com/zhaoliang233/dsh-plugins.git"
+    },
+    {
+      "name": "dsh-mcviseron-plugin",
+      "version": "0.8.5",
+      "modified": "2026-12-05T18:00:17.769Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/cordis",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-host-webserver",
+        "@deepseek-ai/dsh-settings"
+      ],
+      "repository": "git+https://github.com/MCviseron/dsh-mcviseron-plugin.git"
     },
     {
       "name": "dsh-md-plus",
@@ -48854,8 +48817,8 @@
     },
     {
       "name": "dsh-meru",
-      "version": "0.9.2",
-      "modified": "2026-12-10T07:23:47.814Z",
+      "version": "0.9.3",
+      "modified": "2026-12-12T17:19:39.288Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -49131,8 +49094,8 @@
     },
     {
       "name": "dsh-miloco-bridge",
-      "version": "0.2.2",
-      "modified": "2026-12-09T15:33:31.195Z",
+      "version": "0.2.3",
+      "modified": "2026-12-12T18:53:44.844Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -49517,8 +49480,8 @@
     },
     {
       "name": "dsh-mnemon",
-      "version": "0.5.66",
-      "modified": "2026-12-12T04:20:37.643Z",
+      "version": "0.5.67",
+      "modified": "2026-12-12T18:42:42.894Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -49539,18 +49502,6 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/omdsh-dev/dsh-mnemon.git"
-    },
-    {
-      "name": "dsh-mnemos-continuity",
-      "version": "1.7.6",
-      "modified": "2026-11-20T11:53:28.472Z",
-      "bundle": true,
-      "client": false,
-      "clientInject": [],
-      "hostDeps": [
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/xthingillu-sketch/dsh-mnemos-continuity.git"
     },
     {
       "name": "dsh-mo-anything",
@@ -49721,8 +49672,8 @@
     },
     {
       "name": "dsh-mobile-plugin",
-      "version": "0.5.182",
-      "modified": "2026-12-11T22:06:37.657Z",
+      "version": "0.5.183",
+      "modified": "2026-12-12T18:51:47.931Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -49749,29 +49700,6 @@
       ],
       "hostDeps": [],
       "repository": null
-    },
-    {
-      "name": "dsh-mobile-remote",
-      "version": "0.1.0",
-      "modified": "2026-08-16T07:16:59.186Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-ui-slots"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-agent",
-        "@deepseek-ai/dsh-agent-default-model",
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-host-webserver",
-        "@deepseek-ai/dsh-llm",
-        "@deepseek-ai/dsh-session",
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/good-boy4069/dsh-mobile-remote.git"
     },
     {
       "name": "dsh-mobile-shell",
@@ -49811,8 +49739,8 @@
     },
     {
       "name": "dsh-mobile-use",
-      "version": "1.4.42",
-      "modified": "2026-12-09T11:19:32.924Z",
+      "version": "1.4.43",
+      "modified": "2026-12-12T18:00:20.331Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -50238,21 +50166,6 @@
       ],
       "hostDeps": [],
       "repository": "git+https://github.com/downer-dr/dsh-model-routing.git"
-    },
-    {
-      "name": "dsh-model-tabs",
-      "version": "0.1.1",
-      "modified": "2026-11-06T13:45:26.154Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-model-selection",
-        "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-renderer"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/LINGTIAN303/dsh-model-tabs.git"
     },
     {
       "name": "dsh-model-team",
@@ -51159,8 +51072,8 @@
     },
     {
       "name": "dsh-native-shot",
-      "version": "1.1.2",
-      "modified": "2026-11-20T19:37:12.169Z",
+      "version": "1.1.5",
+      "modified": "2026-12-12T18:24:39.747Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -51395,6 +51308,18 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/zenVibeCoding/dsh-newapi-provider.git"
+    },
+    {
+      "name": "dsh-next-prompt",
+      "version": "0.6.1",
+      "modified": "2026-10-28T05:26:21.863Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [
+        "@deepseek-ai/schemastery"
+      ],
+      "repository": "git+https://github.com/Tleon-H/dsh-next-prompt.git"
     },
     {
       "name": "dsh-next-step-suggestion",
@@ -51891,18 +51816,6 @@
       "clientInject": [],
       "hostDeps": [],
       "repository": "git+https://github.com/Pasumao/dsh-plugin-notify.git"
-    },
-    {
-      "name": "dsh-notify-ar",
-      "version": "0.1.2",
-      "modified": "2026-11-07T22:22:07.484Z",
-      "bundle": true,
-      "client": false,
-      "clientInject": [],
-      "hostDeps": [
-        "@deepseek-ai/cordis"
-      ],
-      "repository": "git+https://github.com/qusaykhadour/dsh-notify-ar.git"
     },
     {
       "name": "dsh-notify-card",
@@ -52800,8 +52713,8 @@
     },
     {
       "name": "dsh-oh-my-claude",
-      "version": "1.7.6",
-      "modified": "2026-12-10T16:41:36.642Z",
+      "version": "1.8.0",
+      "modified": "2026-12-13T00:18:27.940Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -53102,8 +53015,8 @@
     },
     {
       "name": "dsh-open-in-dsh",
-      "version": "0.3.7",
-      "modified": "2026-12-02T04:13:22.449Z",
+      "version": "0.3.8",
+      "modified": "2026-12-12T19:23:01.174Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -53479,8 +53392,8 @@
     },
     {
       "name": "dsh-opendesign-corouter",
-      "version": "0.3.5",
-      "modified": "2026-11-22T12:41:57.245Z",
+      "version": "0.3.6",
+      "modified": "2026-12-12T17:59:37.648Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -54231,16 +54144,6 @@
       "repository": "git+https://github.com/QDNBD/dsh-panel-pins.git"
     },
     {
-      "name": "dsh-panel-tidy",
-      "version": "0.2.1",
-      "modified": "2026-11-14T17:18:54.801Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [],
-      "hostDeps": [],
-      "repository": "git+https://github.com/SternChiri/dsh-panel-tidy.git"
-    },
-    {
       "name": "dsh-panel-updater",
       "version": "1.0.8",
       "modified": "2026-12-01T05:54:36.911Z",
@@ -54320,8 +54223,8 @@
     },
     {
       "name": "dsh-paper-workbench",
-      "version": "2.1.2",
-      "modified": "2026-12-12T08:23:13.847Z",
+      "version": "2.1.3",
+      "modified": "2026-12-12T18:22:19.109Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -55568,6 +55471,22 @@
       "repository": "git+https://github.com/LukeYzb/dsh-planbox-dyb.git"
     },
     {
+      "name": "dsh-planet",
+      "version": "0.2.2",
+      "modified": "2026-11-29T01:48:44.019Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/SiliconRaven/dsh-planet.git"
+    },
+    {
       "name": "dsh-planning-with-files",
       "version": "1.0.4",
       "modified": "2026-12-03T21:08:47.541Z",
@@ -56058,6 +55977,25 @@
       "repository": "git+https://github.com/BeiningCheng/dsh-plugin-browser-bridge.git"
     },
     {
+      "name": "dsh-plugin-builder",
+      "version": "0.2.3",
+      "modified": "2026-11-04T14:37:08.333Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/cordis",
+        "@deepseek-ai/dsh-skill"
+      ],
+      "repository": "git+https://github.com/WilShi/dsh-plugin-builder.git"
+    },
+    {
       "name": "dsh-plugin-bulkpublish",
       "version": "0.1.1",
       "modified": "2026-11-04T14:38:59.553Z",
@@ -56401,8 +56339,8 @@
     },
     {
       "name": "dsh-plugin-debugging",
-      "version": "0.8.3",
-      "modified": "2026-11-29T09:51:21.286Z",
+      "version": "0.9.0",
+      "modified": "2026-12-12T19:16:37.607Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -56732,6 +56670,16 @@
       "repository": "git+https://github.com/atifjubaer/skills.git"
     },
     {
+      "name": "dsh-plugin-game-time",
+      "version": "0.16.3",
+      "modified": "2026-11-21T17:01:03.321Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/super0plant/dsh-plugin-game-time.git"
+    },
+    {
       "name": "dsh-plugin-garmin-connect",
       "version": "0.1.22",
       "modified": "2026-11-06T08:39:04.044Z",
@@ -56800,8 +56748,8 @@
     },
     {
       "name": "dsh-plugin-github",
-      "version": "0.2.5",
-      "modified": "2026-12-12T08:40:27.368Z",
+      "version": "0.2.6",
+      "modified": "2026-12-12T17:52:03.384Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -56934,6 +56882,18 @@
         "@deepseek-ai/cordis"
       ],
       "repository": "git+https://github.com/EiffelBS/dsh-plugin-ideas-manager.git"
+    },
+    {
+      "name": "dsh-plugin-im-remote-control",
+      "version": "0.2.1",
+      "modified": "2026-11-19T15:26:26.922Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [
+        "@deepseek-ai/schemastery"
+      ],
+      "repository": "git+https://github.com/raven3005672/dsh-plugin-im-remote-control.git"
     },
     {
       "name": "dsh-plugin-image-tools",
@@ -57590,8 +57550,8 @@
     },
     {
       "name": "dsh-plugin-no-workspace",
-      "version": "1.5.7",
-      "modified": "2026-12-01T21:26:16.007Z",
+      "version": "1.5.8",
+      "modified": "2026-12-13T02:21:25.448Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -58123,6 +58083,18 @@
       "repository": "git+https://github.com/leoan698-tom/dsh-sessivra.git"
     },
     {
+      "name": "dsh-plugin-sets",
+      "version": "0.2.1",
+      "modified": "2026-11-22T00:48:30.171Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/ytclaw01/dsh-plugin-sets.git"
+    },
+    {
       "name": "dsh-plugin-share",
       "version": "0.2.5",
       "modified": "2026-10-22T15:17:50.302Z",
@@ -58192,22 +58164,6 @@
       "repository": "git+https://github.com/yinsiyuan83/dsh-plugin-skill-library.git"
     },
     {
-      "name": "dsh-plugin-skin-studio",
-      "version": "1.0.36",
-      "modified": "2026-11-11T20:51:49.548Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-layout",
-        "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-sidebar",
-        "@deepseek-ai/dsh-client-ui-theme"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/ghostmss86-afk/dsh-skin-studio.git"
-    },
-    {
       "name": "dsh-plugin-slim",
       "version": "0.1.9",
       "modified": "2026-12-09T21:17:25.643Z",
@@ -58221,8 +58177,8 @@
     },
     {
       "name": "dsh-plugin-smooth-stream",
-      "version": "1.6.8",
-      "modified": "2026-12-02T00:02:17.109Z",
+      "version": "1.6.9",
+      "modified": "2026-12-13T01:40:41.687Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -59124,8 +59080,8 @@
     },
     {
       "name": "dsh-pocket-ios",
-      "version": "0.9.11",
-      "modified": "2026-12-12T17:07:17.896Z",
+      "version": "0.9.13",
+      "modified": "2026-12-12T17:28:05.089Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -59955,21 +59911,6 @@
       "repository": "git+https://github.com/Lovenndme/dsh-profile-stats.git"
     },
     {
-      "name": "dsh-progress-caption",
-      "version": "0.3.1",
-      "modified": "2026-10-24T15:22:30.671Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-chat",
-        "@deepseek-ai/dsh-client-locale"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/wanted09527/dsh-progress-caption.git"
-    },
-    {
       "name": "dsh-progress-nudge",
       "version": "0.3.0",
       "modified": "2026-11-23T10:14:22.088Z",
@@ -60430,12 +60371,11 @@
     },
     {
       "name": "dsh-prompt-optimizer",
-      "version": "2.0.3",
-      "modified": "2026-09-03T09:03:57.833Z",
+      "version": "2.0.4",
+      "modified": "2026-12-13T02:40:14.729Z",
       "bundle": true,
       "client": true,
       "clientInject": [
-        "@deepseek-ai/dsh-client-runtime",
         "@deepseek-ai/dsh-client-locale",
         "@deepseek-ai/dsh-client-ui-conversation",
         "@deepseek-ai/dsh-client-ui-settings"
@@ -60572,8 +60512,8 @@
     },
     {
       "name": "dsh-prompt-zh",
-      "version": "1.3.11",
-      "modified": "2026-12-11T22:04:06.732Z",
+      "version": "1.3.12",
+      "modified": "2026-12-12T18:01:22.191Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -60756,12 +60696,13 @@
     },
     {
       "name": "dsh-ptc-cordis-preset",
-      "version": "0.27.0",
-      "modified": "2026-11-12T09:18:13.724Z",
+      "version": "0.31.0",
+      "modified": "2026-12-12T18:37:31.260Z",
       "bundle": true,
       "client": true,
       "clientInject": [
         "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-primitives",
         "@deepseek-ai/dsh-client-ui-slots",
         "@deepseek-ai/dsh-client-ui-settings"
       ],
@@ -60786,8 +60727,8 @@
     },
     {
       "name": "dsh-ptc-plus",
-      "version": "0.5.9",
-      "modified": "2026-12-11T23:02:02.530Z",
+      "version": "0.5.10",
+      "modified": "2026-12-13T01:08:01.373Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -60826,8 +60767,8 @@
     },
     {
       "name": "dsh-publish-helper",
-      "version": "0.24.1",
-      "modified": "2026-12-08T17:01:15.034Z",
+      "version": "0.24.2",
+      "modified": "2026-12-13T01:31:51.972Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -61670,8 +61611,8 @@
     },
     {
       "name": "dsh-qwen-paint",
-      "version": "1.2.10",
-      "modified": "2026-12-09T15:49:17.067Z",
+      "version": "1.2.11",
+      "modified": "2026-12-12T21:31:50.644Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -62061,6 +62002,19 @@
       "repository": "git+https://github.com/PerryLink/dsh-reach.git"
     },
     {
+      "name": "dsh-read-aloud",
+      "version": "0.1.0",
+      "modified": "2026-09-18T07:03:34.425Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/cccc12138/dsh-read-aloud.git"
+    },
+    {
       "name": "dsh-read-aloud-neural",
       "version": "0.6.2",
       "modified": "2026-10-21T16:14:04.306Z",
@@ -62257,8 +62211,8 @@
     },
     {
       "name": "dsh-recent-tasks",
-      "version": "0.5.6",
-      "modified": "2026-11-21T09:53:04.128Z",
+      "version": "0.5.7",
+      "modified": "2026-12-13T02:46:06.919Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -62266,7 +62220,7 @@
         "@deepseek-ai/dsh-client-shortcuts",
         "@deepseek-ai/dsh-client-ui-renderer",
         "@deepseek-ai/dsh-client-ui-sidebar",
-        "@deepseek-ai/dsh-client-ui-settings-plugins",
+        "@deepseek-ai/dsh-client-ui-settings-general",
         "@deepseek-ai/dsh-client-ui-workspace"
       ],
       "hostDeps": [
@@ -63093,8 +63047,8 @@
     },
     {
       "name": "dsh-research-team-preset",
-      "version": "0.4.0",
-      "modified": "2026-12-09T05:06:38.850Z",
+      "version": "0.4.1",
+      "modified": "2026-12-12T20:37:33.618Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -63156,8 +63110,8 @@
     },
     {
       "name": "dsh-restart-anywhere",
-      "version": "0.1.8",
-      "modified": "2026-11-28T17:58:26.605Z",
+      "version": "0.1.9",
+      "modified": "2026-12-12T22:41:25.577Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -63493,6 +63447,18 @@
       "clientInject": [],
       "hostDeps": [],
       "repository": "git+https://github.com/PerryLink/dsh-os.git"
+    },
+    {
+      "name": "dsh-rinko-nai",
+      "version": "1.2.3",
+      "modified": "2026-11-22T17:19:59.720Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [
+        "@deepseek-ai/cordis"
+      ],
+      "repository": "git+https://github.com/holosama212/dsh-rinko-nai.git"
     },
     {
       "name": "dsh-ris-ide",
@@ -63996,6 +63962,16 @@
       "repository": "git+https://github.com/PerryLink/dsh-safety-ledger-check.git"
     },
     {
+      "name": "dsh-sansheng-liubu",
+      "version": "1.2.1",
+      "modified": "2026-11-14T18:32:52.261Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/shilaoban666/dsh-imperial-court.git"
+    },
+    {
       "name": "dsh-sap-gui-companion",
       "version": "1.0.4",
       "modified": "2026-11-29T12:02:34.294Z",
@@ -64019,18 +63995,6 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/mantonlove/dsh-saynext.git"
-    },
-    {
-      "name": "dsh-scalpel",
-      "version": "1.0.2",
-      "modified": "2026-12-12T16:27:16.789Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-chat"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/elegant01/dsh-scalpel.git"
     },
     {
       "name": "dsh-schedule-later",
@@ -64236,6 +64200,20 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/MaxHou-infinity/dsh-scout.git"
+    },
+    {
+      "name": "dsh-screen-pet",
+      "version": "1.10.6",
+      "modified": "2026-12-12T22:47:02.570Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-connection"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/dsh-tools"
+      ],
+      "repository": null
     },
     {
       "name": "dsh-screen-switcher",
@@ -64609,6 +64587,23 @@
       "repository": "git+https://github.com/w21180239/dsh-self-compact.git"
     },
     {
+      "name": "dsh-self-review",
+      "version": "0.4.2",
+      "modified": "2026-10-25T10:05:54.002Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/schemastery"
+      ],
+      "repository": "git+https://github.com/XiaoOu2024/dsh-self-review.git"
+    },
+    {
       "name": "dsh-selfnote",
       "version": "0.16.25",
       "modified": "2026-12-11T12:18:44.027Z",
@@ -64863,6 +64858,16 @@
       "repository": "git+https://github.com/taoziliyouchong/dsh-session-autarchive.git"
     },
     {
+      "name": "dsh-session-branch",
+      "version": "1.3.10",
+      "modified": "2026-12-05T17:26:11.957Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/adorable520665/dsh-session-branch.git"
+    },
+    {
       "name": "dsh-session-clean",
       "version": "1.6.6",
       "modified": "2026-11-23T04:09:48.317Z",
@@ -64874,19 +64879,6 @@
       ],
       "hostDeps": [],
       "repository": "git+https://github.com/Ansellwan/DeepSeekHarness-Session-Delete.git"
-    },
-    {
-      "name": "dsh-session-completion-notify",
-      "version": "1.4.0",
-      "modified": "2026-11-07T16:56:02.960Z",
-      "bundle": true,
-      "client": false,
-      "clientInject": [],
-      "hostDeps": [
-        "@deepseek-ai/dsh-session",
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/achievejia/dsh-session-completion-notify.git"
     },
     {
       "name": "dsh-session-conductor",
@@ -65319,8 +65311,8 @@
     },
     {
       "name": "dsh-session-matrix",
-      "version": "0.19.4",
-      "modified": "2026-12-04T16:44:13.626Z",
+      "version": "0.21.4",
+      "modified": "2026-12-13T01:18:12.032Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -65408,12 +65400,13 @@
     },
     {
       "name": "dsh-session-navigator",
-      "version": "1.2.4",
-      "modified": "2026-12-06T06:12:06.829Z",
+      "version": "1.3.0",
+      "modified": "2026-12-12T19:34:22.290Z",
       "bundle": true,
       "client": true,
       "clientInject": [
-        "@deepseek-ai/dsh-client-ui-slots"
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-primitives"
       ],
       "hostDeps": [
         "@deepseek-ai/cordis"
@@ -65432,8 +65425,8 @@
     },
     {
       "name": "dsh-session-ops",
-      "version": "0.2.11",
-      "modified": "2026-12-02T10:13:21.684Z",
+      "version": "0.2.12",
+      "modified": "2026-12-12T19:22:35.133Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -65940,18 +65933,6 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/john-walks-slow/dsh-set-model.git"
-    },
-    {
-      "name": "dsh-settings-arranger",
-      "version": "0.1.8",
-      "modified": "2026-11-08T13:18:21.435Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-settings"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/HelloQingTao/dsh-settings-arranger.git"
     },
     {
       "name": "dsh-settings-customizer",
@@ -66571,8 +66552,8 @@
     },
     {
       "name": "dsh-sidebar-tuner",
-      "version": "0.4.8",
-      "modified": "2026-12-12T17:07:36.894Z",
+      "version": "0.4.9",
+      "modified": "2026-12-12T18:34:01.900Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -66971,8 +66952,8 @@
     },
     {
       "name": "dsh-skill-mcp-panel",
-      "version": "2.4.0",
-      "modified": "2026-12-08T11:33:01.417Z",
+      "version": "2.4.1",
+      "modified": "2026-12-12T18:44:33.036Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -67101,8 +67082,8 @@
     },
     {
       "name": "dsh-skill-wiser",
-      "version": "1.3.0",
-      "modified": "2026-12-11T05:52:56.162Z",
+      "version": "1.3.1",
+      "modified": "2026-12-12T17:59:48.192Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -67563,6 +67544,23 @@
       "repository": "git+https://github.com/pengtang1024/dsh-smart-provider.git"
     },
     {
+      "name": "dsh-smart-restart",
+      "version": "0.5.1",
+      "modified": "2026-08-22T21:19:04.096Z",
+      "bundle": true,
+      "client": false,
+      "clientInject": [],
+      "hostDeps": [
+        "@deepseek-ai/cordis",
+        "@deepseek-ai/dsh-agent",
+        "@deepseek-ai/dsh-home-paths",
+        "@deepseek-ai/dsh-llm",
+        "@deepseek-ai/dsh-session",
+        "@deepseek-ai/dsh-tools"
+      ],
+      "repository": "git+https://github.com/edusrez/dsh-smart-restart.git"
+    },
+    {
       "name": "dsh-smart-selection-translate",
       "version": "0.1.2",
       "modified": "2026-10-30T13:17:38.059Z",
@@ -67844,8 +67842,8 @@
     },
     {
       "name": "dsh-soul-md",
-      "version": "0.15.0",
-      "modified": "2026-12-11T08:25:00.050Z",
+      "version": "0.16.0",
+      "modified": "2026-12-13T00:49:02.418Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -67938,8 +67936,8 @@
     },
     {
       "name": "dsh-source-inbox",
-      "version": "0.2.1",
-      "modified": "2026-11-17T07:19:15.724Z",
+      "version": "0.2.2",
+      "modified": "2026-12-12T20:57:01.546Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -68035,18 +68033,6 @@
       "repository": "git+https://github.com/adithyanraj03/dsh-spell-check.git"
     },
     {
-      "name": "dsh-spinner-words",
-      "version": "0.9.2",
-      "modified": "2026-11-07T21:51:48.601Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-settings"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/uuicdown/dsh-spinner-words.git"
-    },
-    {
       "name": "dsh-spirit",
       "version": "0.13.13",
       "modified": "2026-12-09T17:02:19.319Z",
@@ -68106,21 +68092,6 @@
       ],
       "hostDeps": [],
       "repository": "git+https://github.com/mhlywxl/dsh-split-workspace.git"
-    },
-    {
-      "name": "dsh-spotlight",
-      "version": "1.0.2",
-      "modified": "2026-11-07T19:13:44.542Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-ui-workspace",
-        "@deepseek-ai/dsh-client-ui-layout"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/dsh"
-      ],
-      "repository": "git+https://github.com/mdalboni/dsh-spotlight.git"
     },
     {
       "name": "dsh-sql",
@@ -68522,8 +68493,8 @@
     },
     {
       "name": "dsh-stock-analysis",
-      "version": "0.2.18",
-      "modified": "2026-12-11T06:40:39.549Z",
+      "version": "0.2.19",
+      "modified": "2026-12-12T19:27:29.173Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -69051,8 +69022,8 @@
     },
     {
       "name": "dsh-subscriptions",
-      "version": "0.3.13",
-      "modified": "2026-11-30T12:44:40.517Z",
+      "version": "0.5.0",
+      "modified": "2026-12-12T21:22:37.648Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -69074,8 +69045,8 @@
     },
     {
       "name": "dsh-subusage",
-      "version": "1.1.5",
-      "modified": "2026-12-09T10:56:35.884Z",
+      "version": "1.1.6",
+      "modified": "2026-12-12T18:01:31.319Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -69148,8 +69119,8 @@
     },
     {
       "name": "dsh-super-kanban",
-      "version": "0.12.4",
-      "modified": "2026-12-11T10:54:30.520Z",
+      "version": "0.12.5",
+      "modified": "2026-12-13T01:35:20.344Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -69765,6 +69736,18 @@
       "clientInject": [],
       "hostDeps": [],
       "repository": "git+https://github.com/7starsseeker/dsh-task-anchor.git"
+    },
+    {
+      "name": "dsh-task-budget",
+      "version": "1.0.0",
+      "modified": "2026-11-10T06:41:48.097Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/Andromder/dsh-task-budget.git"
     },
     {
       "name": "dsh-task-dispatch-table",
@@ -70735,8 +70718,8 @@
     },
     {
       "name": "dsh-theme-endfield",
-      "version": "1.2.9",
-      "modified": "2026-11-27T13:39:21.847Z",
+      "version": "1.2.10",
+      "modified": "2026-12-12T18:14:09.840Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -71335,8 +71318,8 @@
     },
     {
       "name": "dsh-tiaforge",
-      "version": "0.9.9",
-      "modified": "2026-12-12T10:12:08.491Z",
+      "version": "0.9.11",
+      "modified": "2026-12-13T02:26:12.689Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -72339,8 +72322,8 @@
     },
     {
       "name": "dsh-tool-drawer",
-      "version": "0.1.2",
-      "modified": "2026-11-27T10:31:46.275Z",
+      "version": "0.2.0",
+      "modified": "2026-12-12T17:18:53.470Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -73388,22 +73371,6 @@
       "repository": "git+https://github.com/ctfliar/dsh-ui-restore.git"
     },
     {
-      "name": "dsh-ui-scale",
-      "version": "0.1.5",
-      "modified": "2026-10-17T21:37:23.748Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-renderer",
-        "@deepseek-ai/dsh-client-ui-settings"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/juliankang4/dsh-ui-scale.git"
-    },
-    {
       "name": "dsh-ui-settings-icons",
       "version": "0.2.0",
       "modified": "2026-11-14T14:47:20.131Z",
@@ -73586,8 +73553,8 @@
     },
     {
       "name": "dsh-unified-router",
-      "version": "0.9.58",
-      "modified": "2026-12-12T14:12:49.372Z",
+      "version": "0.9.59",
+      "modified": "2026-12-12T20:40:26.125Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -73658,8 +73625,8 @@
     },
     {
       "name": "dsh-unlag",
-      "version": "1.17.19",
-      "modified": "2026-12-12T13:24:21.607Z",
+      "version": "1.17.20",
+      "modified": "2026-12-13T00:55:41.565Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -73890,16 +73857,6 @@
       "repository": "git+https://github.com/w-callan-w/dsh-usage-overview.git"
     },
     {
-      "name": "dsh-usage-peak",
-      "version": "1.8.0",
-      "modified": "2026-12-02T13:00:24.772Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [],
-      "hostDeps": [],
-      "repository": "git+https://github.com/hseons/dsh-usage-peak.git"
-    },
-    {
       "name": "dsh-usage-rings",
       "version": "1.1.5",
       "modified": "2026-11-30T02:44:56.355Z",
@@ -73910,23 +73867,6 @@
       ],
       "hostDeps": [],
       "repository": "git+https://github.com/sevenqcx/dsh-usage-rings.git"
-    },
-    {
-      "name": "dsh-usage-spend",
-      "version": "0.2.2",
-      "modified": "2026-11-07T16:50:55.361Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "@deepseek-ai/dsh-client-locale",
-        "@deepseek-ai/dsh-client-ui-slots",
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-chat"
-      ],
-      "hostDeps": [
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/iamwaller/dsh-usage-spend.git"
     },
     {
       "name": "dsh-usage-state",
@@ -73945,6 +73885,18 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/takboo/dsh-usage-state.git"
+    },
+    {
+      "name": "dsh-use-codex",
+      "version": "0.4.2",
+      "modified": "2026-11-06T09:17:08.029Z",
+      "bundle": true,
+      "client": false,
+      "clientInject": [],
+      "hostDeps": [
+        "@deepseek-ai/schemastery"
+      ],
+      "repository": "git+https://github.com/chaorenzeng/dsh-use-codex.git"
     },
     {
       "name": "dsh-useful-tools",
@@ -74028,6 +73980,18 @@
       "repository": "git+https://github.com/HauWong/dsh-utodo.git"
     },
     {
+      "name": "dsh-vantage",
+      "version": "0.1.48",
+      "modified": "2026-12-12T18:01:49.018Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/regrevia/dsh-vantage.git"
+    },
+    {
       "name": "dsh-vaultwarden",
       "version": "0.18.2",
       "modified": "2026-12-12T05:30:55.364Z",
@@ -74073,6 +74037,21 @@
       "repository": "git+https://github.com/1250589385/dsh-vendor-quick-switch.git"
     },
     {
+      "name": "dsh-verbose",
+      "version": "0.8.3",
+      "modified": "2026-11-06T03:44:59.295Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-api-remotes"
+      ],
+      "hostDeps": [
+        "@deepseek-ai/dsh-typert-protocol"
+      ],
+      "repository": "git+https://github.com/adithyanraj03/dsh-verbose.git"
+    },
+    {
       "name": "dsh-verify-gate",
       "version": "0.1.7",
       "modified": "2026-11-22T15:40:05.272Z",
@@ -74094,8 +74073,8 @@
     },
     {
       "name": "dsh-vertex-argon",
-      "version": "2.6.2",
-      "modified": "2026-12-12T01:44:18.682Z",
+      "version": "2.6.3",
+      "modified": "2026-12-12T19:00:30.025Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -74793,8 +74772,8 @@
     },
     {
       "name": "dsh-volcengine-provider",
-      "version": "0.2.28",
-      "modified": "2026-12-09T07:24:58.131Z",
+      "version": "0.2.29",
+      "modified": "2026-12-12T17:55:59.281Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -76281,8 +76260,8 @@
     },
     {
       "name": "dsh-win-multi-bash",
-      "version": "0.8.3",
-      "modified": "2026-12-04T06:51:49.004Z",
+      "version": "0.9.0",
+      "modified": "2026-12-12T18:10:33.754Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -76296,7 +76275,9 @@
         "@deepseek-ai/dsh-sandbox",
         "@deepseek-ai/dsh-sandbox-windows-acl",
         "@deepseek-ai/dsh-shell",
+        "@deepseek-ai/dsh-subprocess",
         "@deepseek-ai/dsh-tools",
+        "@deepseek-ai/dsh-util-bwrap",
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/Dinosaur-MC/dsh-win-multi-bash.git"
@@ -76408,8 +76389,8 @@
     },
     {
       "name": "dsh-windows-parallel-mcp",
-      "version": "0.29.0",
-      "modified": "2026-12-12T14:58:38.537Z",
+      "version": "0.31.0",
+      "modified": "2026-12-12T21:02:34.009Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -76725,8 +76706,8 @@
     },
     {
       "name": "dsh-workbuddy-bridge",
-      "version": "0.5.12",
-      "modified": "2026-12-06T04:56:16.312Z",
+      "version": "0.6.0",
+      "modified": "2026-12-12T19:16:39.908Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -76944,8 +76925,8 @@
     },
     {
       "name": "dsh-workbuddy-theme",
-      "version": "2.3.1",
-      "modified": "2026-12-12T17:09:43.992Z",
+      "version": "2.3.2",
+      "modified": "2026-12-12T17:25:14.455Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -77682,18 +77663,6 @@
       "repository": "git+https://github.com/better-er/dsh-write-rule-guard.git"
     },
     {
-      "name": "dsh-ws-deflate",
-      "version": "0.1.1",
-      "modified": "2026-10-20T23:47:40.045Z",
-      "bundle": true,
-      "client": false,
-      "clientInject": [],
-      "hostDeps": [
-        "@deepseek-ai/schemastery"
-      ],
-      "repository": "git+https://github.com/Wanderingss/dsh-ws-deflate.git"
-    },
-    {
       "name": "dsh-ws-recency",
       "version": "0.38.0",
       "modified": "2026-12-08T11:44:41.578Z",
@@ -78160,6 +78129,18 @@
       "repository": "git+https://github.com/farmertzc-star/dsh-yansu.git"
     },
     {
+      "name": "dsh-year-report",
+      "version": "0.1.1",
+      "modified": "2026-11-13T07:28:32.187Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [
+        "slots"
+      ],
+      "hostDeps": [],
+      "repository": "git+https://github.com/ViolaTan55/dsh-year-report.git"
+    },
+    {
       "name": "dsh-yebian",
       "version": "0.2.9",
       "modified": "2026-12-09T09:34:32.284Z",
@@ -78171,6 +78152,16 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/Lh1314-China/dsh-yebian.git"
+    },
+    {
+      "name": "dsh-yingma-canvas",
+      "version": "0.2.3",
+      "modified": "2026-11-29T01:15:17.593Z",
+      "bundle": true,
+      "client": true,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/barnetshen/dsh-yingma-canvas.git"
     },
     {
       "name": "dsh-yorha-ui",
@@ -78262,8 +78253,8 @@
     },
     {
       "name": "dsh-zcode-startplan",
-      "version": "1.0.9",
-      "modified": "2026-12-10T16:43:15.250Z",
+      "version": "1.0.10",
+      "modified": "2026-12-12T18:52:34.513Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -78320,8 +78311,8 @@
     },
     {
       "name": "dsh-zen-remote",
-      "version": "3.0.2",
-      "modified": "2026-12-07T10:51:10.249Z",
+      "version": "3.1.0",
+      "modified": "2026-12-12T18:03:44.390Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -78360,18 +78351,6 @@
       "repository": "git+https://github.com/big-li99/dsh-zentao-panel.git"
     },
     {
-      "name": "dsh-zh-layer",
-      "version": "0.7.0",
-      "modified": "2026-11-11T07:51:49.935Z",
-      "bundle": true,
-      "client": true,
-      "clientInject": [
-        "slots"
-      ],
-      "hostDeps": [],
-      "repository": "git+https://github.com/Lin-AxiomSight/dsh-zh-layer.git"
-    },
-    {
       "name": "dsh-zh-thinking",
       "version": "1.0.1",
       "modified": "2026-10-30T02:36:20.015Z",
@@ -78402,8 +78381,8 @@
     },
     {
       "name": "dsh-zhihu-search",
-      "version": "2.2.2",
-      "modified": "2026-11-06T17:44:14.043Z",
+      "version": "2.3.0",
+      "modified": "2026-12-12T19:16:49.274Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -78426,8 +78405,8 @@
     },
     {
       "name": "dsh-zhou",
-      "version": "3.31.2",
-      "modified": "2026-12-12T13:24:52.902Z",
+      "version": "3.32.2",
+      "modified": "2026-12-12T20:38:00.358Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -78451,6 +78430,16 @@
         "@deepseek-ai/dsh-client-ui-theme"
       ],
       "repository": "git+https://github.com/zuoyunlai/dsh-zhuoer-theme.git"
+    },
+    {
+      "name": "dsh-zipx",
+      "version": "1.0.20",
+      "modified": "2026-12-09T13:57:01.972Z",
+      "bundle": true,
+      "client": false,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/Digiforge6688/dsh-director.git"
     },
     {
       "name": "dsh-ziwei",
@@ -78549,20 +78538,6 @@
       "clientInject": [],
       "hostDeps": [],
       "repository": "git+https://github.com/hAcKlyc/dsh-zsearch.git"
-    },
-    {
-      "name": "dsh-zspace",
-      "version": "0.4.1",
-      "modified": "2026-11-07T00:42:29.244Z",
-      "bundle": true,
-      "client": false,
-      "clientInject": [],
-      "hostDeps": [
-        "@deepseek-ai/cordis",
-        "@deepseek-ai/dsh-system-prompt",
-        "@deepseek-ai/dsh-tools"
-      ],
-      "repository": "git+https://github.com/439436269-ctrl/dsh-zspace.git"
     },
     {
       "name": "dsha-to-dshgo",
@@ -78988,8 +78963,8 @@
     },
     {
       "name": "glitchless-dsh",
-      "version": "0.1.21",
-      "modified": "2026-12-10T01:17:42.908Z",
+      "version": "0.1.22",
+      "modified": "2026-12-12T23:38:05.432Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -79172,6 +79147,16 @@
         "@deepseek-ai/schemastery"
       ],
       "repository": "git+https://github.com/yuandian-ailaw/yuandian_dsh_plugin.git"
+    },
+    {
+      "name": "humanizer-ru",
+      "version": "3.34.0",
+      "modified": "2026-12-12T22:07:14.172Z",
+      "bundle": true,
+      "client": false,
+      "clientInject": [],
+      "hostDeps": [],
+      "repository": "git+https://github.com/ilyautov/humanizer-ru.git"
     },
     {
       "name": "i-am-yuike",
@@ -79435,8 +79420,8 @@
     },
     {
       "name": "local-shell-mcp-dsh",
-      "version": "6.1.2",
-      "modified": "2026-12-08T04:57:18.464Z",
+      "version": "6.1.3",
+      "modified": "2026-12-12T19:01:02.053Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -79592,8 +79577,8 @@
     },
     {
       "name": "meow-memory",
-      "version": "0.33.8",
-      "modified": "2026-12-12T16:16:41.180Z",
+      "version": "0.35.0",
+      "modified": "2026-12-12T18:17:07.049Z",
       "bundle": true,
       "client": true,
       "clientInject": [],
@@ -80088,8 +80073,8 @@
     },
     {
       "name": "pianochart-dsh",
-      "version": "0.3.2",
-      "modified": "2026-12-11T04:56:38.103Z",
+      "version": "0.3.3",
+      "modified": "2026-12-12T18:02:14.819Z",
       "bundle": true,
       "client": false,
       "clientInject": [],
@@ -80342,8 +80327,8 @@
     },
     {
       "name": "sage-mem",
-      "version": "3.1.7",
-      "modified": "2026-12-10T12:56:03.737Z",
+      "version": "3.1.8",
+      "modified": "2026-12-12T17:37:45.975Z",
       "bundle": true,
       "client": true,
       "clientInject": [
@@ -80769,12 +80754,14 @@
     },
     {
       "name": "universal-plugin-hub",
-      "version": "1.6.1",
-      "modified": "2026-11-29T09:55:11.898Z",
+      "version": "2.0.0",
+      "modified": "2026-12-12T18:05:43.930Z",
       "bundle": true,
       "client": true,
       "clientInject": [
-        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-ui-input-trigger",
         "@deepseek-ai/dsh-client-locale",
         "@deepseek-ai/dsh-client-ui-sidebar",
         "@deepseek-ai/dsh-client-ui-layout",
