@@ -1,0 +1,39 @@
+{
+  "from": {
+    "version": "0.3.0-rc.1",
+    "packages": 389,
+    "clientModules": 113
+  },
+  "to": {
+    "version": "0.3.0-rc.2",
+    "packages": 388,
+    "clientModules": 113
+  },
+  "packages": {
+    "added": [],
+    "removed": [
+      "@deepseek-ai/dsh-cua-bundle"
+    ]
+  },
+  "clientModules": {
+    "added": [],
+    "removed": []
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 1,
+    "packagesAdded": 0,
+    "clientModulesRemoved": 0,
+    "exportsRemovedIn": 0,
+    "versionBumps": 377,
+    "breaking": true
+  }
+}
