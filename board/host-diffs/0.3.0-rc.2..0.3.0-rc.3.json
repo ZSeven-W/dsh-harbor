@@ -1,0 +1,54 @@
+{
+  "from": {
+    "version": "0.3.0-rc.2",
+    "packages": 388,
+    "clientModules": 113
+  },
+  "to": {
+    "version": "0.3.0-rc.3",
+    "packages": 388,
+    "clientModules": 114
+  },
+  "packages": {
+    "added": [],
+    "removed": []
+  },
+  "clientModules": {
+    "added": [
+      "@deepseek-ai/dsh-cua-animations"
+    ],
+    "removed": []
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [
+    {
+      "name": "@deepseek-ai/dsh-tool-registry-native",
+      "added": [
+        "Config"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-working-directory-context",
+      "added": [
+        "Config"
+      ],
+      "removed": []
+    }
+  ],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 0,
+    "packagesAdded": 0,
+    "clientModulesRemoved": 0,
+    "exportsRemovedIn": 0,
+    "versionBumps": 377,
+    "breaking": false
+  }
+}
