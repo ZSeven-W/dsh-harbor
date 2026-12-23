@@ -1,0 +1,37 @@
+{
+  "from": {
+    "version": "0.3.0-rc.4",
+    "packages": 388,
+    "clientModules": 114
+  },
+  "to": {
+    "version": "0.3.0-rc.5",
+    "packages": 388,
+    "clientModules": 114
+  },
+  "packages": {
+    "added": [],
+    "removed": []
+  },
+  "clientModules": {
+    "added": [],
+    "removed": []
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 0,
+    "packagesAdded": 0,
+    "clientModulesRemoved": 0,
+    "exportsRemovedIn": 0,
+    "versionBumps": 377,
+    "breaking": false
+  }
+}
