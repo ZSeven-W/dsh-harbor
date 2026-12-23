@@ -1,0 +1,153 @@
+{
+  "from": {
+    "version": "0.3.0-alpha.1",
+    "packages": 389,
+    "clientModules": 113
+  },
+  "to": {
+    "version": "0.4.0-alpha.1",
+    "packages": 386,
+    "clientModules": 115
+  },
+  "packages": {
+    "added": [
+      "@deepseek-ai/dsh-auxiliary-model",
+      "@deepseek-ai/dsh-client-ui-code-viewer",
+      "@deepseek-ai/dsh-client-ui-worktree",
+      "@deepseek-ai/dsh-exec-host-policy",
+      "@deepseek-ai/dsh-progress-updates",
+      "@deepseek-ai/dsh-session-environment"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-agent-tool-presentation",
+      "@deepseek-ai/dsh-client-ui-workflow-run",
+      "@deepseek-ai/dsh-cua-bundle",
+      "@deepseek-ai/dsh-experimental-ralph-bundle",
+      "@deepseek-ai/dsh-tool-exec-host",
+      "@deepseek-ai/dsh-tool-ralph",
+      "@deepseek-ai/dsh-tool-workflow",
+      "@deepseek-ai/dsh-workflow",
+      "@deepseek-ai/dsh-workflow-ptc"
+    ]
+  },
+  "clientModules": {
+    "added": [
+      "@deepseek-ai/dsh-client-ui-code-viewer",
+      "@deepseek-ai/dsh-client-ui-worktree",
+      "@deepseek-ai/dsh-cua-animations"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-client-ui-workflow-run"
+    ]
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [
+    {
+      "name": "@deepseek-ai/cordis",
+      "added": [
+        "normalizeServiceName"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-agent",
+      "added": [],
+      "removed": [
+        "agentCarrier"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-client-ui-exec-host",
+      "added": [
+        "ExecHostWorkspaceError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-worktree",
+      "added": [],
+      "removed": [
+        "CREATED_RECORD",
+        "createdWorktreeSchema",
+        "generatedWorktreeName",
+        "worktreeProjection"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-sandbox",
+      "added": [
+        "ESCALATION_SCHEMA_FIELDS"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-persistence",
+      "added": [
+        "SESSION_FORK_INHERITED_COUNT_MISMATCH",
+        "checkForkSource"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-title-llm",
+      "added": [
+        "bindSessionTitleModel"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-subagent",
+      "added": [],
+      "removed": [
+        "STRUCTURED_OUTPUT_TOOL",
+        "parentAgentOptionsForDelegation"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-tool-registry-native",
+      "added": [
+        "Config"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-workspace-path",
+      "added": [
+        "listedWorkingDirectory",
+        "resolveWorkingDirectory"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-working-directory-context",
+      "added": [
+        "Config"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-workspace",
+      "added": [
+        "EnvironmentResourcesInvalidError",
+        "EnvironmentUnknownError",
+        "WorkspaceSessionOwnedError"
+      ],
+      "removed": []
+    }
+  ],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 9,
+    "packagesAdded": 6,
+    "clientModulesRemoved": 1,
+    "exportsRemovedIn": 3,
+    "versionBumps": 376,
+    "breaking": true
+  }
+}
