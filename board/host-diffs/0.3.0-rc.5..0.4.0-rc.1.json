@@ -1,0 +1,169 @@
+{
+  "from": {
+    "version": "0.3.0-rc.5",
+    "packages": 388,
+    "clientModules": 114
+  },
+  "to": {
+    "version": "0.4.0-rc.1",
+    "packages": 391,
+    "clientModules": 117
+  },
+  "packages": {
+    "added": [
+      "@deepseek-ai/dsh-auxiliary-model",
+      "@deepseek-ai/dsh-client-commands",
+      "@deepseek-ai/dsh-client-input-trigger",
+      "@deepseek-ai/dsh-client-ui-code-viewer",
+      "@deepseek-ai/dsh-client-ui-worktree",
+      "@deepseek-ai/dsh-exec-host-policy",
+      "@deepseek-ai/dsh-progress-updates",
+      "@deepseek-ai/dsh-session-environment",
+      "@deepseek-ai/dsh-session-search",
+      "@deepseek-ai/dsh-session-search-sqlite",
+      "@deepseek-ai/dsh-util-text-detection"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-agent-tool-presentation",
+      "@deepseek-ai/dsh-client-ui-workflow-run",
+      "@deepseek-ai/dsh-experimental-ralph-bundle",
+      "@deepseek-ai/dsh-tool-exec-host",
+      "@deepseek-ai/dsh-tool-ralph",
+      "@deepseek-ai/dsh-tool-workflow",
+      "@deepseek-ai/dsh-workflow",
+      "@deepseek-ai/dsh-workflow-ptc"
+    ]
+  },
+  "clientModules": {
+    "added": [
+      "@deepseek-ai/dsh-client-commands",
+      "@deepseek-ai/dsh-client-input-trigger",
+      "@deepseek-ai/dsh-client-ui-code-viewer",
+      "@deepseek-ai/dsh-client-ui-worktree"
+    ],
+    "removed": [
+      "@deepseek-ai/dsh-client-ui-workflow-run"
+    ]
+  },
+  "presets": {
+    "added": [],
+    "removed": []
+  },
+  "exports": [
+    {
+      "name": "@deepseek-ai/cordis",
+      "added": [
+        "normalizeServiceName"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-agent",
+      "added": [],
+      "removed": [
+        "agentCarrier"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-client-ui-exec-host",
+      "added": [
+        "ExecHostWorkspaceError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-forge",
+      "added": [
+        "ForgeError"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-worktree",
+      "added": [],
+      "removed": [
+        "CREATED_RECORD",
+        "createdWorktreeSchema",
+        "generatedWorktreeName",
+        "worktreeProjection"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-native-command",
+      "added": [
+        "launchDetached"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-sandbox",
+      "added": [
+        "ESCALATION_SCHEMA_FIELDS"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-persistence",
+      "added": [
+        "SESSION_FORK_INHERITED_COUNT_MISMATCH",
+        "checkForkSource"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-session-title-llm",
+      "added": [
+        "bindSessionTitleModel"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-subagent",
+      "added": [],
+      "removed": [
+        "STRUCTURED_OUTPUT_TOOL",
+        "parentAgentOptionsForDelegation"
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-text-search",
+      "added": [
+        "foldText"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-util-workspace-path",
+      "added": [
+        "listedWorkingDirectory",
+        "resolveWorkingDirectory"
+      ],
+      "removed": []
+    },
+    {
+      "name": "@deepseek-ai/dsh-workspace",
+      "added": [
+        "EnvironmentResourcesInvalidError",
+        "EnvironmentUnknownError",
+        "WorkspaceSessionDeleteFailedError",
+        "WorkspaceSessionDeleteOriginError",
+        "WorkspaceSessionDeleteUnsupportedError",
+        "WorkspaceSessionOwnedError",
+        "WorkspaceSessionReleaseTimeoutError"
+      ],
+      "removed": []
+    }
+  ],
+  "unreadable": {
+    "from": [],
+    "to": []
+  },
+  "summary": {
+    "packagesRemoved": 8,
+    "packagesAdded": 11,
+    "clientModulesRemoved": 1,
+    "exportsRemovedIn": 3,
+    "versionBumps": 376,
+    "breaking": true
+  }
+}
