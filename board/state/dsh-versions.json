@@ -1,8 +1,9 @@
 {
   "tags": {
-    "latest": "0.3.0-rc.5",
+    "latest": "0.4.0-rc.1",
+    "alpha": "0.4.0-alpha.3",
     "next": "0.4.0-rc.1",
-    "alpha": "0.4.0-alpha.3"
+    "stage": "0.0.0-stage.1"
   },
   "versions": [
     "0.4.0-rc.1",
@@ -46,5 +47,5 @@
     "0.1.6-alpha.1",
     "0.1.5-rc.3"
   ],
-  "checkedAt": "2026-12-26T20:47:40.859Z"
+  "checkedAt": "2026-12-27T19:38:46.321Z"
 }
