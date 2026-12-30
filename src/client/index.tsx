@@ -59,6 +59,7 @@ const COPY = {
     installs: '安装位置',
     claims: '工具 · 路由 · Provider · 客户端模块',
     tools: '工具', routes: '路由', providers: 'Provider', clientModules: '客户端模块', hooks: '消息钩子',
+    commands: '斜杠命令', skills: '技能', anonymousRoutes: '匿名路由 (auth: anonymous)',
     runtime: '运行时证据',
     runtimeAvailable: '宿主注册表可探测',
     runtimeUnavailable: '宿主注册表不可探测',
@@ -185,6 +186,7 @@ const COPY = {
     installs: 'Installed at',
     claims: 'Tools · routes · providers · client modules',
     tools: 'Tools', routes: 'Routes', providers: 'Providers', clientModules: 'Client modules', hooks: 'Message hooks',
+    commands: 'Commands', skills: 'Skills', anonymousRoutes: 'Anonymous routes (auth: anonymous)',
     runtime: 'Runtime evidence',
     runtimeAvailable: 'host registries discoverable',
     runtimeUnavailable: 'host registries not discoverable',
@@ -860,7 +862,10 @@ function HarborPanel({ ctx }: { ctx: any }) {
     [copy.tools, stringList(runtime.tools)],
     [copy.providers, stringList(runtime.providers)],
     [copy.routes, stringList(runtime.routes)],
+    ...(stringList(runtime.commands).length > 0 || runtime.coverage?.commands?.enumerated ? [[copy.commands, stringList(runtime.commands)] as [string, string[]]] : []),
+    ...(stringList(runtime.skills).length > 0 || runtime.coverage?.skills?.enumerated ? [[copy.skills, stringList(runtime.skills)] as [string, string[]]] : []),
   ] : [];
+  const anonymousRoutes = runtime ? stringList(runtime.anonymousRoutes) : [];
   const attributed = attribution && Array.isArray(attribution.matched) ? attribution.matched : [];
   const unattributed = attribution && Array.isArray(attribution.unattributed) ? attribution.unattributed : [];
   const runtimeKind = (kind: unknown) => {
@@ -970,6 +975,12 @@ function HarborPanel({ ctx }: { ctx: any }) {
                 {runtimeValues(values)}
               </div>
             ))}
+            {anonymousRoutes.length > 0 && (
+              <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' as const, alignItems: 'baseline', color: DRIFT }}>
+                <span style={{ fontSize: 11, fontWeight: 600, minWidth: 62 }}>⚠ {copy.anonymousRoutes}</span>
+                {runtimeValues(anonymousRoutes)}
+              </div>
+            )}
 
             <div style={S.group}>{copy.attribution}</div>
             {attribution === null ? (

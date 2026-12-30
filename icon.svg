@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="3" width="30" height="30" rx="8" fill="url(#harborBg)" />
+  <path d="M18 8.5L26 11.8V17.6C26 22.7 22.6 26.8 18 28.2C13.4 26.8 10 22.7 10 17.6V11.8L18 8.5Z" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="1.9" stroke-linejoin="round" />
+  <circle cx="18" cy="17.5" r="2.6" fill="#FFFFFF" />
+  <path d="M18 20.1V24" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="harborBg" x1="3" y1="3" x2="33" y2="33" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9" />
+      <stop offset="1" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+</svg>
