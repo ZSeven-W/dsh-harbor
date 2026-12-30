@@ -193,6 +193,39 @@ test('an explicitly unresolved host profile fails closed instead of cross-attrib
   assert.deepEqual(attribution.unattributed, [{ kind: 'tool', key: 'shared_tool' }]);
 });
 
+test('collectRuntimeSurface enumerates DSH 0.4 commands, skills, and WebRoute.auth policies', async () => {
+  const ctx = {
+    tools: { schemas: () => [] },
+    llm: { adapters: new Map() },
+    webServer: {
+      exact: new Map([
+        ['/_dsh/a/ping', { kind: 'exact', path: '/_dsh/a/ping', auth: 'anonymous' }],
+        ['/_dsh/a/jobs', { kind: 'exact', path: '/_dsh/a/jobs', auth: () => 'required' }],
+        ['/_dsh/a/config', { kind: 'exact', path: '/_dsh/a/config' }],
+      ]),
+      prefixes: new Map([
+        ['/_dsh/b', { kind: 'prefix', path: '/_dsh/b', auth: 'deny' }],
+      ]),
+    },
+    commands: { list: () => [{ name: 'xcode' }, { name: 'game-studio' }] },
+    skills: { list: async () => [{ name: 'apple-swift' }, { name: 'qa-playbook' }] },
+  };
+
+  const runtime = await collectRuntimeSurface(ctx);
+  assert.equal(runtime.available, true);
+  assert.deepEqual(runtime.commands, ['game-studio', 'xcode']);
+  assert.deepEqual(runtime.skills, ['apple-swift', 'qa-playbook']);
+  assert.deepEqual(runtime.coverage.commands, { enumerated: true, source: 'method:list' });
+  assert.deepEqual(runtime.coverage.skills, { enumerated: true, source: 'method:list' });
+  assert.deepEqual(runtime.routeAuth, {
+    '/_dsh/a/ping': 'anonymous',
+    '/_dsh/a/jobs': 'dynamic',
+    '/_dsh/a/config': 'required',
+    '/_dsh/b': 'deny',
+  });
+  assert.deepEqual(runtime.anonymousRoutes, ['/_dsh/a/ping']);
+});
+
 test('route attribution respects a path-segment boundary', () => {
   const attribution = attributeSurface({
     routes: ['/_dsh/plugin-a', '/_dsh/plugin-a/report', '/_dsh/plugin-ab/report'],

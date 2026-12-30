@@ -70,6 +70,28 @@ const KIND_CONFIG = {
     ],
     fields: ['path', 'name', 'id'],
   },
+  command: {
+    props: [
+      { key: 'commands', trusted: true },
+      { key: 'items', trusted: false },
+    ],
+    calls: [
+      { key: 'list', trusted: true },
+      { key: 'getCommands', trusted: true },
+    ],
+    fields: ['name', 'id'],
+  },
+  skill: {
+    props: [
+      { key: 'skills', trusted: true },
+      { key: 'items', trusted: false },
+    ],
+    calls: [
+      { key: 'list', trusted: true },
+      { key: 'getSkills', trusted: true },
+    ],
+    fields: ['name', 'id'],
+  },
 };
 
 const SECRET_FIELD = /(?:^|[_-])(?:api[_-]?key|access[_-]?token|auth[_-]?token|refresh[_-]?token|oauth[_-]?token|client[_-]?secret|token|secret|password|credential)(?:$|[_-])/i;
@@ -328,10 +350,48 @@ function coverageEntry(probe) {
 }
 
 /**
- * Read the live tool, provider and route registries. Cordis exposes listener
- * names internally, but not the dispatch mode used at each call site; an
- * event listener therefore cannot honestly be called a runtime waterfall.
- * That limitation is represented in both notes and coverage.
+ * Inspect DSH 0.3/0.4 WebRoute.auth policies on registered exact/prefix route
+ * tables without invoking getters or auth functions. Surfaces unconditional
+ * `anonymous` routes separately so security reviews spot open endpoints fast.
+ */
+function collectRouteAuth(webSvc) {
+  const routeAuth = {};
+  const anonymousRoutes = new Set();
+  if (webSvc == null || typeof webSvc !== 'object') {
+    return { routeAuth, anonymousRoutes: [] };
+  }
+  for (const tableKey of ['exact', 'prefixes', 'routes']) {
+    let table;
+    try { table = webSvc[tableKey]; } catch { continue; }
+    if (!table || typeof table !== 'object') continue;
+    for (const [key, item] of safeKeyedEntries(table)) {
+      const descriptors = ownDataDescriptors(item);
+      if (descriptors === null) continue;
+      const pathVal = Object.hasOwn(descriptors.path ?? {}, 'value')
+        ? descriptors.path.value
+        : (typeof key === 'string' ? key : null);
+      const routePath = validName(pathVal, 'route');
+      if (!routePath) continue;
+      const authDesc = descriptors.auth;
+      const authVal = authDesc && Object.hasOwn(authDesc, 'value') ? authDesc.value : undefined;
+      let policy = 'required';
+      if (typeof authVal === 'function') policy = 'dynamic';
+      else if (authVal === 'anonymous' || authVal === 'required' || authVal === 'deny') policy = authVal;
+      routeAuth[routePath] = policy;
+      if (policy === 'anonymous') anonymousRoutes.add(routePath);
+    }
+  }
+  return {
+    routeAuth,
+    anonymousRoutes: [...anonymousRoutes].sort(),
+  };
+}
+
+/**
+ * Read the live tool, provider, route, command, and skill registries. Cordis
+ * exposes listener names internally, but not the dispatch mode used at each
+ * call site; an event listener therefore cannot honestly be called a runtime
+ * waterfall. That limitation is represented in both notes and coverage.
  */
 export async function collectRuntimeSurface(ctx) {
   const result = {
@@ -339,12 +399,18 @@ export async function collectRuntimeSurface(ctx) {
     tools: [],
     providers: [],
     routes: [],
+    routeAuth: {},
+    anonymousRoutes: [],
+    commands: [],
+    skills: [],
     waterfalls: [],
     collectedAt: new Date().toISOString(),
     coverage: {
       tools: { enumerated: false, source: null },
       providers: { enumerated: false, source: null },
       routes: { enumerated: false, source: null },
+      commands: { enumerated: false, source: null },
+      skills: { enumerated: false, source: null },
       waterfalls: { enumerated: false, source: null },
     },
     notes: [],
@@ -361,7 +427,9 @@ export async function collectRuntimeSurface(ctx) {
   const toolsSvc = await resolveService(ctx, 'tools');
   const llmSvc = await resolveService(ctx, 'llm');
   const webSvc = await resolveService(ctx, 'webServer');
-  result.available = toolsSvc != null || llmSvc != null || webSvc != null;
+  const commandsSvc = await resolveService(ctx, 'commands');
+  const skillsSvc = await resolveService(ctx, 'skills');
+  result.available = toolsSvc != null || llmSvc != null || webSvc != null || commandsSvc != null || skillsSvc != null;
 
   if (!result.available) {
     result.notes.push('该 ctx 未暴露任何宿主服务（tools / llm / webServer 均不可用），运行时证据不可采集');
@@ -405,6 +473,32 @@ export async function collectRuntimeSurface(ctx) {
   result.routes = routes.names;
   result.coverage.routes = coverageEntry(routes);
   if (routes.note) result.notes.push(routes.note);
+
+  const { routeAuth, anonymousRoutes } = collectRouteAuth(webSvc);
+  result.routeAuth = routeAuth;
+  result.anonymousRoutes = anonymousRoutes;
+
+  if (commandsSvc != null) {
+    const commands = await collect(
+      commandsSvc, 'command',
+      null,
+      'commands 服务存在，但未暴露可枚举的命令表，本项证据缺失',
+    );
+    result.commands = commands.names;
+    result.coverage.commands = coverageEntry(commands);
+    if (commands.note) result.notes.push(commands.note);
+  }
+
+  if (skillsSvc != null) {
+    const skills = await collect(
+      skillsSvc, 'skill',
+      null,
+      'skills 服务存在，但未暴露可枚举的技能表，本项证据缺失',
+    );
+    result.skills = skills.names;
+    result.coverage.skills = coverageEntry(skills);
+    if (skills.note) result.notes.push(skills.note);
+  }
 
   result.notes.push(waterfallNote);
   return result;

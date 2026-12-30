@@ -90,20 +90,38 @@ function expectedOrigin(req) {
   return new URL(`${scheme}//${authority.host}`).origin;
 }
 
+function isAdmittedPeer(peer) {
+  return peer !== undefined && peer !== null;
+}
+
 /**
  * Stateful/networked GETs need browser CSRF protection in addition to the
  * loopback peer/Host fence. Cross-origin pages can send requests to localhost;
  * Fetch Metadata identifies those requests, while Origin/Referer cover older
- * clients. Headerless non-browser callers remain usable.
+ * clients. On DSH 0.3/0.4 Desktop (`dsh-app://app/`), authenticated Peer
+ * admission replaces the HTTP-only Origin match while still refusing explicit
+ * cross-site requests and foreign HTTP origins.
  */
-function isSameOriginBrowserRequest(req) {
-  const expected = expectedOrigin(req);
-  if (expected === null) return false;
-
+function isSameOriginBrowserRequest(req, peer) {
   const fetchSite = headerValue(req, 'sec-fetch-site')?.trim().toLowerCase();
   if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') return false;
 
   const origin = headerValue(req, 'origin');
+  if (isAdmittedPeer(peer)) {
+    if (!origin) return true;
+    try {
+      const parsed = new URL(origin);
+      if (parsed.protocol === 'dsh-app:') return true;
+      const expected = expectedOrigin(req);
+      return expected !== null && parsed.origin === expected;
+    } catch {
+      return false;
+    }
+  }
+
+  const expected = expectedOrigin(req);
+  if (expected === null) return false;
+
   if (origin) {
     try { if (new URL(origin).origin !== expected) return false; }
     catch { return false; }
@@ -227,19 +245,19 @@ export async function mountHub(ctx, dependencies = {}) {
     };
   };
 
-  const guard = (handler, { sameOrigin = false, methods = ['GET'] } = {}) => async (req, res) => {
-    if (!isLoopbackRequest(req)) {
+  const guard = (handler, { sameOrigin = false, methods = ['GET'] } = {}) => async (req, res, peer) => {
+    if (!isAdmittedPeer(peer) && !isLoopbackRequest(req)) {
       return sendJson(res, 403, { ok: false, error: 'loopback only' });
     }
     if (!methods.includes(req.method)) {
       const allow = methods.join(', ');
       return sendJson(res, 405, { ok: false, error: `${allow} only` }, { allow });
     }
-    if (sameOrigin && !isSameOriginBrowserRequest(req)) {
+    if (sameOrigin && !isSameOriginBrowserRequest(req, peer)) {
       return sendJson(res, 403, { ok: false, error: 'same-origin browser request required' });
     }
     try {
-      return await handler(req, res);
+      return await handler(req, res, peer);
     } catch (error) {
       return sendJson(res, 500, { ok: false, error: errorMessage(error) });
     }

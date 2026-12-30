@@ -83,9 +83,45 @@ async function invoke(routes, path, options = {}) {
     writeHead(code, headers) { status = code; responseHeaders = headers; },
     end(value = '') { body += value; },
   };
-  await route.handler(request(path, options), res);
+  await route.handler(request(path, options), res, options.peer);
   return { status, headers: responseHeaders, body, json: JSON.parse(body) };
 }
+
+test('DSH 0.3/0.4 authenticated Desktop peer admission works for dsh-app:// and synthetic requests while still blocking cross-site', async () => {
+  const host = fakeHost();
+  const dispose = await mountHub(host.ctx, dependencies());
+  const peer = { id: 'desktop-peer-1' };
+
+  const desktopReport = await invoke(host.routes, BASE + '/report', {
+    remoteAddress: undefined,
+    headers: { host: '127.0.0.1:3099', origin: 'dsh-app://app' },
+    peer,
+  });
+  assert.equal(desktopReport.status, 200);
+  assert.equal(desktopReport.json.ok, true);
+
+  const syntheticPing = await invoke(host.routes, BASE + '/ping', {
+    remoteAddress: undefined,
+    headers: {},
+    peer,
+  });
+  assert.equal(syntheticPing.status, 200);
+
+  const crossSiteWithPeer = await invoke(host.routes, BASE + '/report', {
+    remoteAddress: undefined,
+    headers: { 'sec-fetch-site': 'cross-site' },
+    peer,
+  });
+  assert.equal(crossSiteWithPeer.status, 403);
+
+  const foreignOriginWithPeer = await invoke(host.routes, BASE + '/report', {
+    remoteAddress: '127.0.0.1',
+    headers: { host: '127.0.0.1:3099', origin: 'https://attacker.example' },
+    peer,
+  });
+  assert.equal(foreignOriginWithPeer.status, 403);
+  dispose();
+});
 
 test('mountHub exposes four healthy routes and scopes report attribution to the host profile', async () => {
   const host = fakeHost();
